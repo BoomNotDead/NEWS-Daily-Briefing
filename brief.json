@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "lundi 30 novembre 2026", "heure": "08:00", "snapshot": "07:30", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-on techno, mais fragile — rebond IA porté par l'Asie face à des taux US élevés",
+    "pivot": "CAC 8 156",
+    "ne_pas_lacher": "8 100",
+    "vol": "VIX retombe à 23,8 (−11 %) mais reste tendu au-dessus de 20"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8156,   "close_prev": 8109,   "sup1": 8100,   "sup2": 8040,   "res1": 8200,   "res2": 8280,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25441,  "close_prev": 25214,  "sup1": 25200,  "sup2": 25000,  "res1": 25650,  "res2": 25850,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0935, "close_prev": 1.0967, "sup1": 1.0900, "sup2": 1.0850, "res1": 1.1000, "res2": 1.1050, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 95.4,   "close_prev": 94.6,   "sup1": 93.5,   "sup2": 92.0,   "res1": 97.0,   "res2": 98.5,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3653,   "close_prev": null,   "sup1": 3600,   "sup2": 3550,   "res1": 3700,   "res2": 3750,   "biais": "haussier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.94,   "close_prev": 4.87,   "sup1": 4.85,   "sup2": 4.75,   "res1": 5.00,   "res2": 5.10,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.72 }, { "t": "10Y", "v": 4.94 } ],
+    "bund10y": 3.27, "oat10y": 4.76, "spread_2s10s": 22, "spread_oat_bund": 149
+  },
+  "volatilite": { "vix": 23.81 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 1.18 }, { "label": "S&P 500", "pct": 1.60 }, { "label": "Nasdaq", "pct": 2.31 },
+    { "label": "Nikkei", "pct": 1.3 }, { "label": "Kospi", "pct": 3.4 }, { "label": "Hang Seng", "pct": 0.2 }
+  ],
+  "agenda": [
+    { "heure": "02:30", "evenement": "PMI manufacturier Chine (NBS)", "attendu": "49,4", "precedent": "49,3", "tier": 2, "evenement_du_jour": false },
+    { "heure": "14:00", "evenement": "Inflation IPC flash Allemagne (Destatis)", "attendu": "2,8 %", "precedent": "2,8 %", "tier": 1, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech/Semis", "pct": null, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": null, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "haussier" },
+    { "secteur": "Banques", "pct": null, "biais": "neutre" },
+    { "secteur": "Automobile", "pct": null, "biais": "neutre" },
+    { "secteur": "Services publics", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Inflation allemande ≤ 2,8 % et la techno tient", "proba": 45, "alors": "Extension du rebond : CAC vise 8 200 puis 8 280, DAX teste 25 650", "biais": "long" },
+    { "si": "CPI conforme, simple consolidation", "proba": 35, "alors": "Range au-dessus de 8 100 ; la volatilité retombe, pas de direction nette avant la zone euro demain", "biais": "attente" },
+    { "si": "Inflation allemande > 2,8 % et taux US vers 5 %", "proba": 20, "alors": "Prise de bénéfices sur la techno : CAC sous 8 100 vers 8 040, EUR/USD casse 1,0900", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,00 % sur le taux US 10 ans, le scénario de rebond des actions s'essouffle — le coût de l'argent redevient le juge de paix.",
+  "delta": [
+    { "label": "Les semi-conducteurs mènent le rebond mondial", "direction": "up" },
+    { "label": "Taux US 10 ans sous tension (4,94 %)", "direction": "up" },
+    { "label": "OAT-Bund se détend après le verdict S&P (< 150 pb)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Le rebond mondial des valeurs techno/IA se poursuit : après la meilleure semaine de Wall Street depuis avril 2025 (Nasdaq +6,7 % sur la semaine), l'Asie flambe ce matin (Corée +3,4 %, Tokyo +1,3 %) portée par les semi-conducteurs. L'Europe devrait ouvrir en hausse. Nuance importante : cette embellie cohabite avec des taux US élevés (10 ans à 4,94 %) et un dollar au plus haut depuis 19 mois — c'est un rebond technique, pas un feu vert durable.",
+    "pourquoi": "Les investisseurs rachètent la techno après la correction de novembre, en pariant que l'intelligence artificielle reste le moteur de la croissance. Mais l'inflation ne baisse plus (zone euro ~4 %), donc les banques centrales restent fermes : d'où des taux longs qui montent en même temps que les actions, une situation inhabituelle qu'il faut surveiller.",
+    "evenement": "Inflation allemande (estimation flash) à 14h00 : c'est le premier chiffre d'inflation de la zone euro cette semaine, avant l'estimation de toute la zone euro demain. Attendu stable à 2,8 % sur un an. Un chiffre plus élevé raviverait la crainte d'une BCE encore plus ferme et pèserait sur les actions.",
+    "plan_avant": "Ouverture probablement en hausse dans le sillage de l'Asie ; peu de catalyseur européen avant 14h. On laisse courir le mouvement tant que le CAC tient au-dessus de 8 100.",
+    "plan_apres": "À 14h, l'inflation allemande peut réveiller la volatilité : un CPI ≤ 2,8 % soutient les actions et détend les taux ; un CPI > 2,8 % remet la pression sur les taux et menace la techno.",
+    "a_surveiller": "Les semi-conducteurs (SK Hynix et Kioxia en Asie, ASML et STMicro en Europe) qui mènent le rebond, le taux US 10 ans (4,94 %, seuil psychologique des 5 %), et l'écart de taux France-Allemagne après la perspective passée en « négative » par S&P vendredi (note A+ maintenue).",
+    "overnight": "Vendredi à Wall Street : Dow +1,18 %, S&P 500 +1,60 %, Nasdaq +2,31 %. Asie ce matin : Corée +3,4 %, Tokyo +1,3 %, Hong Kong +0,2 %.",
+    "inflation": "4,0 %"
+  },
+  "sources": ["Reuters", "TradingEconomics", "Boursorama", "BCE", "FXStreet"]
+}
