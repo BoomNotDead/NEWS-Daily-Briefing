@@ -1,0 +1,63 @@
+{
+  "meta": { "date_str": "mercredi 2 décembre 2026", "heure": "08:00", "snapshot": "07:50", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence — rebond tech d'hier fragilisé par un 10 ans US repassé au-dessus de 5 %",
+    "pivot": "CAC 8 218",
+    "ne_pas_lacher": "8 150",
+    "vol": "VIX retombé à 19, mais nerveux avant l'ADP (14:15)"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",     "spot": 8218,    "close_prev": 8150,    "sup1": 8150,    "sup2": 8080,    "res1": 8280,    "res2": 8340,    "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",        "spot": 25559,   "close_prev": 25374,   "sup1": 25350,   "sup2": 25150,   "res1": 25750,   "res2": 26000,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",    "spot": 1.0861,  "close_prev": 1.0884,  "sup1": 1.0830,  "sup2": 1.0780,  "res1": 1.0920,  "res2": 1.0970,  "biais": "baissier", "decimals": 4 },
+    { "actif": "US 10 ans",  "spot": 5.07,    "close_prev": 4.96,    "sup1": 4.95,    "sup2": 4.85,    "res1": 5.10,    "res2": 5.20,    "biais": "tension",  "decimals": 2, "unit": "%" },
+    { "actif": "Dollar (DXY)","spot": 104.77, "close_prev": 104.39,  "sup1": 104.0,   "sup2": 103.4,   "res1": 105.2,   "res2": 106.0,   "biais": "haussier", "decimals": 2 },
+    { "actif": "Brent",      "spot": 92.5,    "close_prev": 94.8,    "sup1": 90.0,    "sup2": 88.0,    "res1": 95.0,    "res2": 97.0,    "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",         "spot": 3623,    "close_prev": 3628,    "sup1": 3560,    "sup2": 3500,    "res1": 3680,    "res2": 3750,    "biais": "neutre",   "decimals": 0, "unit": "$" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.84 }, { "t": "10Y", "v": 5.07 } ],
+    "bund10y": 3.34, "oat10y": 4.73, "spread_2s10s": 23, "spread_oat_bund": 139,
+    "fed_funds_proba": "≈ 98 % (hausse)", "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 19.26 },
+  "cross_asset": [
+    { "label": "Nasdaq", "pct": 1.31 }, { "label": "S&P 500", "pct": 0.81 }, { "label": "Dow", "pct": 0.22 },
+    { "label": "Nikkei", "pct": 1.0 }, { "label": "Hang Seng", "pct": -1.54 },
+    { "label": "Brent", "pct": -2.45 }, { "label": "Or", "pct": -0.68 }, { "label": "Dollar (DXY)", "pct": 0.36 }
+  ],
+  "agenda": [
+    { "heure": "14:15", "evenement": "Emploi privé ADP (nov.)", "attendu": "80k", "precedent": "86k", "tier": 2, "evenement_du_jour": true },
+    { "heure": "20:00", "evenement": "Ventes de véhicules US (nov.)", "attendu": "15,70 M", "precedent": "15,50 M", "tier": 3, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Banques", "pct": null, "biais": "haussier" },
+    { "secteur": "Tech/Semis", "pct": null, "biais": "baissier" },
+    { "secteur": "Luxe", "pct": null, "biais": "baissier" },
+    { "secteur": "Énergie", "pct": null, "biais": "neutre" },
+    { "secteur": "Immobilier", "pct": null, "biais": "baissier" },
+    { "secteur": "Industrie", "pct": null, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "ADP < 80k (marché du travail qui ralentit)", "proba": 30, "alors": "Soulagement : le 10 ans US repasse sous 5 %, le CAC vise 8 280 puis 8 340, les valeurs de croissance respirent", "biais": "long" },
+    { "si": "ADP conforme (~80k), pas de surprise", "proba": 45, "alors": "Range nerveux : le CAC coince entre 8 150 et 8 280, on attend le vrai rapport emploi (NFP) de vendredi", "biais": "attente" },
+    { "si": "ADP > 90k (emploi encore solide)", "proba": 25, "alors": "Repli : le 10 ans US vers 5,10–5,20 %, le CAC teste 8 150 puis 8 080, la tech et l'immobilier décrochent", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,10 % sur le 10 ans US, la respiration d'hier sur les actions s'essouffle ; repasser sous 4,95 % redonnerait de l'air à la tech et aux cycliques.",
+  "delta": [
+    { "label": "10 ans US repassé au-dessus de 5 %", "direction": "up" },
+    { "label": "EUR/USD au plus bas depuis avril 2025", "direction": "down" },
+    { "label": "VIX redescendu à 19 après le rebond", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Attention au grand écart : hier soir Wall Street a rebondi (Nasdaq +1,31 %) alors que le taux d'emprunt de l'État américain à 10 ans est repassé AU-DESSUS de 5 %, un seuil psychologique. Ce rebond des actions, porté par les puces et l'IA après un mois de novembre très dur, est fragile tant que les taux montent. Journée de prudence : on digère ce choc de taux avant le chiffre d'emploi ADP à 14:15.",
+    "pourquoi": "Les taux longs US bondissent (10 ans à 5,07 %, +11 points) parce que l'économie américaine reste trop solide : offres d'emploi (JOLTS) à 7,74 M au-dessus des attentes, croissance du 3e trimestre révisée à +4,3 %, inflation encore collante. Résultat : la banque centrale US (Fed) va quasi sûrement MONTER ses taux les 8-9 décembre. Des taux qui montent, c'est un vent de face pour les actions, surtout la techno.",
+    "evenement": "Emploi privé ADP à 14:15 (prévu +80 000 contre +86 000 le mois dernier). C'est une « répétition générale » avant le vrai rapport emploi officiel (NFP) de vendredi. Le poids lourd de la semaine reste la décision de taux de la Fed, les 8-9 décembre.",
+    "plan_avant": "peu de mouvement attendu ; l'Europe ouvre en digérant la flambée des taux US survenue hier soir, après la clôture européenne.",
+    "plan_apres": "après l'ADP, on surveille le 10 ans US et le CAC : cassure de 8 150 = signal de faiblesse, retour au-dessus de 8 280 = le rebond reprend.",
+    "a_surveiller": "le 10 ans US (le seuil des 5 %), le dollar au plus haut depuis ~mars 2025, les semi-conducteurs (craintes autour de Nvidia en Asie), le NFP de vendredi et la Fed les 8-9 décembre.",
+    "overnight": "Nasdaq +1,31 % · S&P 500 +0,81 % · Dow +0,22 % ; Asie mitigée : Nikkei +1,0 % mais Hang Seng −1,54 % sur fond de craintes IA/Nvidia.",
+    "inflation": "Zone euro retombée à 3,7 %, mais c'est l'inflation américaine encore tenace qui pousse la Fed à relever ses taux."
+  },
+  "sources": ["Reuters", "CNBC", "Investing.com", "FXStreet", "TradingEconomics", "Euronews"]
+}
