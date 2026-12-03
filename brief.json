@@ -1,0 +1,58 @@
+{
+  "meta": { "date_str": "jeudi 3 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence avant l'emploi US — dollar au plus haut depuis 21 mois, taux 10 ans > 5 %",
+    "pivot": "CAC 8 360",
+    "ne_pas_lacher": "8 280",
+    "vol": "VIX bas (18) mais risque NFP demain"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8359,   "close_prev": 8218,   "sup1": 8280,   "sup2": 8210,   "res1": 8400,   "res2": 8470,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 25801,  "close_prev": 25559,  "sup1": 25500,  "sup2": 25250,  "res1": 26000,  "res2": 26200,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0855, "close_prev": 1.0875, "sup1": 1.0820, "sup2": 1.0760, "res1": 1.0920, "res2": 1.0980, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 95.3,   "close_prev": 95.14,  "sup1": 93.5,   "sup2": 91.0,   "res1": 97.5,   "res2": 99.5,   "biais": "neutre",   "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3665,   "close_prev": 3660,   "sup1": 3648,   "sup2": 3554,   "res1": 3684,   "res2": 3720,   "biais": "neutre",   "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.08,   "close_prev": 5.07,   "sup1": 5.00,   "sup2": 4.92,   "res1": 5.12,   "res2": 5.20,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.87 }, { "t": "5Y", "v": 4.93 }, { "t": "10Y", "v": 5.08 } ],
+    "bund10y": 3.28, "oat10y": 4.66, "spread_2s10s": 21, "spread_oat_bund": 138,
+    "fed_funds_proba": "≈ 99 % (hausse +25 pb)", "fed_funds_range": "4,00–4,25 % attendu (9 déc.)"
+  },
+  "volatilite": { "vix": 18.4 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.63 }, { "label": "S&P 500", "pct": -0.04 }, { "label": "Nasdaq", "pct": -0.45 },
+    { "label": "Nikkei", "pct": 1.6 }, { "label": "Hang Seng", "pct": -1.0 }, { "label": "EuroStoxx 50", "pct": 1.23 }
+  ],
+  "agenda": [
+    { "heure": "14:30", "evenement": "Inscriptions hebdomadaires au chômage (US)", "attendu": "195k", "precedent": "189k", "tier": 2, "evenement_du_jour": false },
+    { "heure": "16:00", "evenement": "ISM Services (PMI non-manufacturier US)", "attendu": "54,5", "precedent": "54,5", "tier": 2, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Défense", "pct": 2.9, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": 1.91, "biais": "haussier" },
+    { "secteur": "Technologie", "pct": 0.27, "biais": "neutre" },
+    { "secteur": "Mines & métaux", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "ISM Services > 55 (économie US solide), les taux montent encore", "proba": 30, "alors": "Pression : CAC rejette 8 400 et replie vers 8 280 ; EUR/USD casse 1,0820", "biais": "short" },
+    { "si": "Données conformes (ISM ≈ 54,5, claims ≈ 195k), marché en attente de l'emploi", "proba": 50, "alors": "Range 8 300–8 400, consolidation du rebond, volume faible", "biais": "attente" },
+    { "si": "ISM < 53 ou claims > 210k (signes de ralentissement)", "proba": 20, "alors": "Rebond : CAC vise 8 470, détente du 10 ans US sous 5,00 %", "biais": "long" }
+  ],
+  "invalidation": "Au-dessus de 5,20 % sur le taux US 10 ans, le rebond des actions européennes est menacé et le dollar accélère encore.",
+  "delta": [
+    { "label": "Dollar au plus haut depuis 21 mois (DXY ~104,7)", "direction": "up" },
+    { "label": "Taux US 10 ans au-dessus de 5 %", "direction": "up" },
+    { "label": "Tech US sous pression (Nvidia -3 %)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Journée d'attente avant le rapport emploi américain (NFP) de demain. Les marchés sont désormais quasi certains que la banque centrale US va MONTER ses taux le 9 décembre (c'est rare), ce qui pousse le dollar au plus haut depuis près de 2 ans et le taux à 10 ans au-dessus de 5 %. L'Europe, elle, reste portée par la défense et l'aéronautique (Airbus a bondi de 6,4 % hier).",
+    "pourquoi": "L'inflation américaine ne baisse plus assez : la Fed se prépare donc à durcir sa politique, pas à l'assouplir. Des taux plus élevés rendent le dollar plus attractif et pèsent surtout sur les valeurs technologiques (chères et très sensibles aux taux).",
+    "evenement": "Deux chiffres US aujourd'hui : les inscriptions hebdomadaires au chômage (14h30) et l'indice ISM des services (16h), qui mesure la santé du secteur des services. Ils servent d'apéritif avant le gros chiffre de l'emploi (NFP) attendu demain.",
+    "plan_avant": "peu de mouvement le matin ; les opérateurs attendent les chiffres de l'après-midi et surtout l'emploi de demain.",
+    "plan_apres": "si l'ISM ressort très fort, les taux montent encore et la tech souffre ; s'il déçoit, léger soulagement. On surveille le CAC entre 8 280 (plancher) et 8 400 (plafond).",
+    "a_surveiller": "le dollar (EUR/USD proche de 1,085, au plus bas depuis avril 2025) et le taux US 10 ans : tant qu'il reste au-dessus de 5 %, la tech reste sous pression.",
+    "overnight": "Dow +0,63 % (solide) · S&P 500 -0,04 % · Nasdaq -0,45 % (Nvidia -3 %) · Nikkei +1,6 % · Hang Seng -1,0 %."
+  },
+  "sources": ["BFM Bourse", "Boursorama", "Reuters", "Trading Economics", "CME FedWatch", "FXStreet", "Investing.com"]
+}
