@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "mercredi 9 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Attentisme avant la Fed — Wall Street a rebondi, l'Europe reste prudente, taux US scotchés à 5 %",
+    "pivot": "CAC 8 310",
+    "ne_pas_lacher": "8 250",
+    "vol": "VIX 21,8 — pic de volatilité attendu à 20h (décision Fed)"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8310,   "close_prev": 8310,   "sup1": 8250,   "sup2": 8180,   "res1": 8360,   "res2": 8430,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 25759,  "close_prev": 25759,  "sup1": 25500,  "sup2": 25250,  "res1": 26000,  "res2": 26250,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0862, "close_prev": 1.0865, "sup1": 1.0820, "sup2": 1.0790, "res1": 1.0900, "res2": 1.0950, "biais": "neutre",   "decimals": 4 },
+    { "actif": "Brent",     "spot": 89.6,   "close_prev": 89.9,   "sup1": 88.0,   "sup2": 86.0,   "res1": 92.0,   "res2": 95.0,   "biais": "neutre",   "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3765,   "close_prev": 3781,   "sup1": 3720,   "sup2": 3680,   "res1": 3820,   "res2": 3860,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.01,   "close_prev": 5.01,   "sup1": 4.95,   "sup2": 4.88,   "res1": 5.05,   "res2": 5.10,   "biais": "tendu",    "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.80 }, { "t": "5Y", "v": 4.85 }, { "t": "10Y", "v": 5.01 } ],
+    "bund10y": null, "oat10y": null, "spread_2s10s": 21, "spread_oat_bund": null,
+    "fed_funds_proba": "≈ 95 % (hausse 25 pb)", "fed_funds_range": "4,00–4,25 % (attendu ce soir)"
+  },
+  "volatilite": { "vix": 21.83 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.63 }, { "label": "S&P 500", "pct": 0.48 }, { "label": "Nasdaq", "pct": 0.84 },
+    { "label": "Semis (SOX)", "pct": -0.65 }, { "label": "WTI", "pct": 0.87 }, { "label": "Or", "pct": -0.9 }
+  ],
+  "agenda": [
+    { "heure": "20:00", "evenement": "Décision de taux de la Fed (FOMC)", "attendu": "4,00–4,25 %", "precedent": "3,75–4,00 %", "tier": 1, "move_implicite": "±1,2 %", "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Banques",       "pct": null, "biais": "haussier" },
+    { "secteur": "Tech/Semis",    "pct": null, "biais": "baissier" },
+    { "secteur": "Luxe",          "pct": null, "biais": "baissier" },
+    { "secteur": "Énergie",       "pct": null, "biais": "neutre" },
+    { "secteur": "Automobile",    "pct": null, "biais": "baissier" },
+    { "secteur": "Immobilier",    "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Hausse 25 pb + ton accommodant (dot plot = pause en 2027)", "proba": 30, "alors": "Détente des taux et bol d'air : CAC vise 8 360 puis 8 420, EUR/USD rebondit > 1,0900", "biais": "long" },
+    { "si": "Hausse 25 pb sans surprise, ton neutre (statu quo)", "proba": 45, "alors": "Range : la volatilité retombe après 20h30, CAC entre 8 250 et 8 360", "biais": "attente" },
+    { "si": "Ton ferme / dot plot signale d'autres hausses en 2027", "proba": 25, "alors": "Dollar et taux montent, actions sous pression : CAC teste 8 250 puis 8 180, EUR/USD < 1,0820, or sous 3 720", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,10 % sur le taux US 10 ans, le scénario de stabilisation des actions s'effrite ; un repli sous 4,95 % redonnerait de l'air à l'appétit pour le risque.",
+  "delta": [
+    { "label": "Wall Street rebondit avant la Fed (Dow +0,63 %)", "direction": "up" },
+    { "label": "Taux US 10 ans scotché à 5,01 %", "direction": "stable" },
+    { "label": "L'or recule avant la décision (-0,9 %)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Grosse journée : ce soir à 20h, la banque centrale américaine (la Fed) rend sa dernière décision de taux de l'année. Une hausse de 0,25 % est quasi certaine — donc ce n'est pas le chiffre qui compte, mais ce que la Fed dira pour 2027. En attendant, Wall Street a rebondi hier (surtout les éditeurs de logiciels), mais l'Europe reste prudente et les taux américains restent collés à 5 %.",
+    "pourquoi": "La Fed monte ses taux parce que l'inflation reste trop forte. Des taux élevés rendent l'argent plus cher : c'est un frein pour les actions (surtout la tech) et pour l'or, et ça soutient le dollar. C'est pour ça que l'or baisse et que l'euro peine face au dollar.",
+    "evenement": "Décision de taux de la Fed (FOMC) à 20h, puis conférence de presse à 20h30. On attend +0,25 %, soit une fourchette de 4,00–4,25 %. Le point clé, ce sont les « dot plots » : le graphique où chaque membre de la Fed indique où il voit les taux l'an prochain. S'ils signalent d'autres hausses en 2027, les marchés peuvent baisser.",
+    "plan_avant": "Peu de mouvement avant 20h : les gros acteurs attendent. Journée calme, volumes faibles.",
+    "plan_apres": "Pic de volatilité probable après 20h. On regarde si le CAC tient 8 250 (signal de faiblesse s'il casse) ou franchit 8 360 (signal de force).",
+    "a_surveiller": "Le taux US 10 ans (bloqué à 5 % — au-dessus de 5,10 %, c'est mauvais pour les actions), les semi-conducteurs (en baisse 3 jours de suite) et le dollar. Demain (jeudi) : l'inflation US de novembre.",
+    "overnight": "Dow +0,63 % · S&P 500 +0,48 % · Nasdaq +0,84 % (rebond mené par les logiciels : IBM, Cisco, Microsoft) · semis -0,65 %.",
+    "inflation": "3,7 % (dernier taux annuel officiel, septembre)"
+  },
+  "sources": ["CME FedWatch", "Reuters", "CNBC", "FXStreet", "TradingEconomics", "BLS"]
+}
