@@ -1,0 +1,61 @@
+{
+  "meta": { "date_str": "jeudi 10 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence avant l'inflation US — rebond asiatique, Europe hésitante",
+    "pivot": "CAC 8 350",
+    "ne_pas_lacher": "8 320",
+    "vol": "VIX ~21,8 — nerveux avant 14h30"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8350,   "close_prev": 8376,   "sup1": 8320,   "sup2": 8260,   "res1": 8400,   "res2": 8440,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 25900,  "close_prev": 25975,  "sup1": 25800,  "sup2": 25600,  "res1": 26100,  "res2": 26300,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0865, "close_prev": 1.0868, "sup1": 1.0820, "sup2": 1.0780, "res1": 1.0900, "res2": 1.0950, "biais": "neutre",   "decimals": 4 },
+    { "actif": "Brent",     "spot": 88.0,   "close_prev": 88.3,   "sup1": 86.5,   "sup2": 85.0,   "res1": 90.0,   "res2": 91.5,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3780,   "close_prev": 3774,   "sup1": 3720,   "sup2": 3680,   "res1": 3820,   "res2": 3860,   "biais": "neutre",   "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.96,   "close_prev": 5.02,   "sup1": 4.90,   "sup2": 4.85,   "res1": 5.00,   "res2": 5.06,   "biais": "detente",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.82 }, { "t": "5Y", "v": 4.86 }, { "t": "10Y", "v": 4.96 } ],
+    "bund10y": 3.17, "oat10y": 4.47, "spread_2s10s": 14, "spread_oat_bund": 130
+  },
+  "volatilite": { "vix": 21.8 },
+  "cross_asset": [
+    { "label": "Nikkei", "pct": 1.51 }, { "label": "Corée (KOSPI)", "pct": 1.99 },
+    { "label": "Nasdaq", "pct": 0.16 }, { "label": "S&P 500", "pct": 0.01 },
+    { "label": "Dow", "pct": -0.01 }, { "label": "Brent", "pct": -0.37 }
+  ],
+  "agenda": [
+    { "heure": "09:30", "evenement": "Décision de taux BNS (banque centrale suisse)", "attendu": "0,00 %", "precedent": "0,00 %", "tier": 2, "evenement_du_jour": false },
+    { "heure": "14:30", "evenement": "Inflation US (IPC) de novembre", "attendu": "3,7 % a/a", "precedent": "3,7 % a/a", "tier": 1, "evenement_du_jour": true },
+    { "heure": "14:30", "evenement": "Inscriptions hebdomadaires au chômage US", "attendu": "191 k", "precedent": "181 k", "tier": 2, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Défense", "pct": 2.7, "biais": "haussier" },
+    { "secteur": "Banques", "pct": 1.5, "biais": "haussier" },
+    { "secteur": "Voyage/Loisirs", "pct": 1.3, "biais": "haussier" },
+    { "secteur": "Tech/Semis", "pct": 0.3, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "IPC plus doux qu'attendu (cœur ≤ 2,8 %)", "proba": 30, "alors": "Soulagement : CAC vise 8 440, EUR/USD repasse 1,0900. Invalidé sous 8 350.", "biais": "long" },
+    { "si": "IPC conforme (titre 3,7 %, cœur 2,9 %)", "proba": 45, "alors": "Range nerveux : CAC 8 320–8 400, la volatilité retombe après 14h30. Toute sortie de range donne le signal.", "biais": "attente" },
+    { "si": "IPC plus chaud (cœur ≥ 3,0 %)", "proba": 25, "alors": "Baisse : CAC teste 8 260, EUR/USD sous 1,0820, 10 ans US vers 5,00 %. Invalidé au-dessus de 8 400.", "biais": "short" }
+  ],
+  "invalidation": "Si le CAC casse 8 320 après le chiffre d'inflation de 14h30, le scénario de range cède et la prudence l'emporte ; au-dessus de 8 400, c'est le soulagement qui prend le dessus.",
+  "delta": [
+    { "label": "Fed a monté les taux à 4,00–4,25 % et en annonce 2 de plus en 2027", "direction": "up" },
+    { "label": "Taux US 10 ans en détente (−6 pb) malgré la hausse Fed", "direction": "down" },
+    { "label": "Rebond des puces (Micron +11 %, Nvidia +2 %) porte l'Asie", "direction": "up" }
+  ],
+  "condense": {
+    "idee": "La banque centrale américaine (la Fed) a surpris hier soir : elle a monté ses taux à 4,00–4,25 % ET prévient qu'elle compte encore les monter deux fois en 2027 pour casser l'inflation. Après avoir plongé, Wall Street a fini à l'équilibre et l'Asie rebondit fort ce matin (valeurs de puces en tête). Aujourd'hui tout tourne autour d'un seul chiffre : l'inflation US de 14h30. L'Europe ouvre un peu dans le rouge, prudente avant ce test.",
+    "pourquoi": "La Fed monte les taux quand les prix montent trop vite : des taux plus élevés freinent l'économie, et donc l'inflation. Fait inhabituel : malgré ces hausses, le taux à 10 ans a BAISSÉ. Le marché parie que la Fed va finir par étouffer l'inflation — ce qui est bon pour les obligations longues et explique la détente des taux.",
+    "evenement": "Inflation US (IPC) de novembre à 14h30. Attendu : +3,7 % sur un an, comme en septembre (dernier chiffre publié ; celui d'octobre n'a pas pu l'être après la fermeture budgétaire). Le point sensible, c'est l'inflation « cœur » (hors énergie et alimentation), attendue en hausse à 2,9 %. Si elle dépasse 3 %, cela donne raison à la Fed d'être ferme → défavorable aux actions. Si elle déçoit, soulagement.",
+    "plan_avant": "peu de mouvement, l'Europe patiente ; les futures pointent −0,3 %. On évite d'ouvrir une position lourde avant 14h30.",
+    "plan_apres": "pic de volatilité probable. On regarde si le CAC casse 8 320 (signal prudent) ou repasse 8 400 (soulagement).",
+    "a_surveiller": "l'inflation « cœur » US (2,9 % attendu), le dollar (DXY ~104,7) et les valeurs techno/puces qui ont porté le rebond de cette nuit.",
+    "overnight": "Nikkei +1,5 % (repasse 60 000) · Corée +2,0 % · Nasdaq +0,16 % · Dow −0,01 % · S&P +0,01 %.",
+    "inflation": "3,7 % attendu (cœur 2,9 %)"
+  },
+  "sources": ["Reuters", "CNBC", "TradingEconomics", "FXStreet", "Investing.com"]
+}
