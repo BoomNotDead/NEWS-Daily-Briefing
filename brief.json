@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "vendredi 11 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-off — le dollar et les taux US commandent, prudence sur les actions",
+    "pivot": "CAC 8 260",
+    "ne_pas_lacher": "8 200",
+    "vol": "VIX à 26, nervosité élevée"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8260.81, "close_prev": 8375.78, "sup1": 8200,   "sup2": 8120,   "res1": 8340,   "res2": 8420,   "biais": "baissier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25605,   "close_prev": 25977,   "sup1": 25400,  "sup2": 25000,  "res1": 25980,  "res2": 26300,  "biais": "baissier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0770,  "close_prev": 1.0885,  "sup1": 1.0720, "sup2": 1.0680, "res1": 1.0820, "res2": 1.0890, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 89.4,    "close_prev": 89.7,    "sup1": 87.5,   "sup2": 85.0,   "res1": 91.5,   "res2": 93.5,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3683,    "close_prev": 3835,    "sup1": 3600,   "sup2": 3520,   "res1": 3760,   "res2": 3840,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.93,    "close_prev": 4.97,    "sup1": 4.85,   "sup2": 4.78,   "res1": 5.00,   "res2": 5.08,   "biais": "neutre",   "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.78 }, { "t": "5Y", "v": 4.78 }, { "t": "10Y", "v": 4.93 } ],
+    "bund10y": 3.17, "oat10y": 4.47, "spread_2s10s": 15, "spread_oat_bund": 130
+  },
+  "volatilite": { "vix": 26.23 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -3.13 }, { "label": "S&P 500", "pct": -2.91 }, { "label": "Nasdaq", "pct": -3.03 },
+    { "label": "Nikkei", "pct": -3.22 }, { "label": "Or", "pct": -3.9 }, { "label": "Argent", "pct": -8.19 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Pas de publication majeure aujourd'hui", "tier": 3, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech/Semis", "pct": null, "biais": "baissier" },
+    { "secteur": "Défense", "pct": null, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": null, "biais": "baissier" },
+    { "secteur": "Banques", "pct": null, "biais": "neutre" },
+    { "secteur": "Énergie", "pct": null, "biais": "baissier" },
+    { "secteur": "Industrie", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Les acheteurs défendent 8 200 sur le CAC", "proba": 40, "alors": "Rebond technique vers 8 340 (comblement partiel du trou de jeudi) ; invalidé si repassage sous 8 200", "biais": "attente" },
+    { "si": "La panique continue (VIX > 28, dollar encore plus haut)", "proba": 40, "alors": "Le CAC enfonce 8 200 et vise 8 120, le DAX sous 25 400 ; objectif bas 8 120, invalidation au-dessus de 8 340", "biais": "short" },
+    { "si": "Waller/Cook adoucissent le ton à 20h", "proba": 20, "alors": "Détente : CAC repasse 8 340, VIX reflue sous 24, EUR/USD rebondit vers 1,0820", "biais": "long" }
+  ],
+  "invalidation": "Au-dessus de 5,00 % sur le taux US 10 ans ou d'un DXY > 106,5, le scénario de stabilisation des actions tombe : le dollar et les taux aspirent la liquidité.",
+  "delta": [
+    { "label": "Dollar (DXY) au plus haut depuis 21 mois", "direction": "up" },
+    { "label": "VIX bondit de 26 %, la peur revient", "direction": "up" },
+    { "label": "Or et argent décrochent avec la hausse du dollar", "direction": "down" },
+    { "label": "Pétrole sous pression (détente Iran + dollar fort)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Journée risk-off. La banque centrale américaine (Fed) a monté ses taux mercredi et prévient qu'elle pourrait recommencer en 2027 ; l'inflation reste trop haute (3,7 %). Résultat : les actions ont chuté partout (Wall Street −3 %, Asie −3 %), le dollar s'est envolé et l'or a plongé. Pas de grosse statistique ce vendredi, mais le marché reste nerveux : on surveille si la baisse se poursuit ou si les actions se stabilisent.",
+    "pourquoi": "Des taux plus hauts rendent le crédit plus cher et pèsent sur les actions. Ils rendent aussi le dollar plus rémunérateur : le dollar monte, et comme l'or ne rapporte pas d'intérêt, il baisse quand le dollar grimpe. C'est l'enchaînement qui domine aujourd'hui.",
+    "evenement": "Aucune grande donnée chiffrée aujourd'hui (les gros événements, hausse de taux Fed et inflation US, sont déjà passés cette semaine). On écoute deux responsables de la Fed : Christopher Waller à 20h00 et Lisa Cook à 20h15 (heure de Paris). S'ils calment le jeu, les marchés respirent ; s'ils confirment la fermeté, la pression continue.",
+    "plan_avant": "Matinée sans catalyseur chiffré : le marché vit sur la peur de la veille. On regarde si le CAC tient 8 200 ; au-dessous, la baisse peut s'accélérer.",
+    "plan_apres": "Les prises de parole de la Fed sont en soirée. D'ici là, le dollar (DXY) et le VIX servent de boussole : dollar qui monte + VIX qui monte = on reste prudent.",
+    "a_surveiller": "le dollar (DXY ~105,7, plus haut depuis 21 mois), le VIX (26), et les valeurs techno/semi-conducteurs qui mènent la baisse.",
+    "overnight": "Wall Street en chute jeudi : Dow −3,1 %, S&P −2,9 %, Nasdaq −3,0 %. VIX 26 (+26 %). Asie dans le rouge (Nikkei −3,2 %). Or −3,9 %, argent −8,2 %.",
+    "inflation": "3,7 %"
+  },
+  "sources": ["Reuters", "FXStreet", "TradingEconomics", "Investing.com", "Cboe"]
+}
