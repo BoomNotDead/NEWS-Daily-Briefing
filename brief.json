@@ -1,0 +1,58 @@
+{
+  "meta": { "date_str": "lundi 14 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Rebond technique prudent — on teste si le sursaut de vendredi tient",
+    "pivot": "CAC 8 230",
+    "ne_pas_lacher": "8 150",
+    "vol": "VIX retombe à 23 mais reste élevé"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8230,   "close_prev": 8261,   "sup1": 8150,   "sup2": 8080,   "res1": 8300,   "res2": 8380,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 25316,  "close_prev": 25605,  "sup1": 25100,  "sup2": 24900,  "res1": 25550,  "res2": 25800,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0781, "close_prev": 1.0759, "sup1": 1.0730, "sup2": 1.0680, "res1": 1.0820, "res2": 1.0870, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 84.77,  "close_prev": 90.18,  "sup1": 83.0,   "sup2": 81.0,   "res1": 87.0,   "res2": 90.0,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3730,   "close_prev": 3681,   "sup1": 3680,   "sup2": 3620,   "res1": 3780,   "res2": 3830,   "biais": "haussier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.88,   "close_prev": 4.93,   "sup1": 4.80,   "sup2": 4.74,   "res1": 4.93,   "res2": 5.00,   "biais": "detente",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.74 }, { "t": "10Y", "v": 4.88 } ],
+    "bund10y": 3.12, "oat10y": 4.46, "spread_2s10s": 14, "spread_oat_bund": 134,
+    "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 23.25 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -0.31 }, { "label": "S&P 500", "pct": 0.28 }, { "label": "Nasdaq", "pct": 1.09 },
+    { "label": "Nikkei", "pct": 1.54 }, { "label": "Hang Seng", "pct": 0.27 }, { "label": "Brent", "pct": -6.0 }, { "label": "Or", "pct": 1.32 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Pas de publication majeure aujourd'hui", "tier": 3, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Tech / Semis", "pct": null, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "baissier" },
+    { "secteur": "Banques", "pct": null, "biais": "neutre" },
+    { "secteur": "Or / Mines", "pct": null, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": null, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "Le rebond de vendredi tient (Asie + futures US verts, dollar qui souffle)", "proba": 45, "alors": "Hausse : le CAC comble le gap vers 8 300, puis vise 8 380 ; invalidation sous 8 150", "biais": "long" },
+    { "si": "Range nerveux à faibles volumes avant le PPI US de mardi", "proba": 35, "alors": "Oscillation 8 150–8 300, on attend l'inflation de demain avant de s'engager", "biais": "attente" },
+    { "si": "Le dollar réaccélère et le 10 ans US repasse > 4,93 %", "proba": 20, "alors": "Baisse : retour sur 8 150 puis 8 080 ; au-dessus de 8 300 le scénario s'annule", "biais": "short" }
+  ],
+  "invalidation": "Si le taux US à 10 ans repasse au-dessus de 4,93 % (dollar qui réaccélère), la tentative de rebond des actions européennes s'essouffle.",
+  "delta": [
+    { "label": "Pétrole : -6 % vendredi (espoirs de paix en Iran)", "direction": "down" },
+    { "label": "Dollar au plus haut depuis 21 mois (DXY ~105,5)", "direction": "up" },
+    { "label": "VIX redescend de 26 à 23", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Tentative de rebond prudente. Le CAC a fini en léger repli vendredi (-0,37 %, à 8 230) après une semaine très dure, mais ce matin l'Asie (Nikkei +1,5 %) et les contrats à terme américains sont dans le vert — d'où un biais de rebond fragile, à confirmer.",
+    "pourquoi": "La banque centrale américaine (la Fed) a SURPRIS tout le monde en MONTANT ses taux de 0,25 % le 9 décembre (à 4,00-4,25 %) pour casser l'inflation, au lieu de les baisser. Résultat : les actions ont chuté toute la semaine (S&P 500 -3,2 %, DAX -2,3 %). Vendredi, les valeurs de puces ont rebondi (Nasdaq +1,1 %) et ce rebond tente de se prolonger aujourd'hui.",
+    "evenement": "Journée calme côté chiffres. Le vrai rendez-vous est DEMAIN mardi 15 déc. à 14h30 (Paris) : le PPI US (prix à la production) — le prochain test d'inflation qui dira si la Fed a raison de rester ferme. Cette semaine aussi, décisions de taux de la BoE (Royaume-Uni), de la BCE (zone euro) et de la BoJ (Japon).",
+    "plan_avant": "Peu de catalyseur aujourd'hui, volumes faibles : on observe surtout si le rebond de vendredi résiste. Tant que 8 150 tient sur le CAC, le scénario de stabilisation reste valable.",
+    "plan_apres": "Sur l'ouverture US (15h30 Paris), on regarde si le dollar continue de souffler : s'il baisse, les actions respirent ; s'il repart vers ses plus hauts, la pression revient avant le PPI de demain.",
+    "a_surveiller": "Le dollar (au plus haut depuis 21 mois, DXY ~105,5), le pétrole (Brent retombé sous 85 $) et le taux US à 10 ans (4,88 %, détendu de 5 points vendredi).",
+    "overnight": "Vendredi (clôture US) : Dow -0,31 % · S&P 500 +0,28 % · Nasdaq +1,09 %. Asie lundi : Nikkei +1,5 %, Hang Seng ~stable."
+  },
+  "sources": ["Investing.com", "Reuters", "Trading Economics", "CNBC", "Seeking Alpha (Treasury snapshot)"]
+}
