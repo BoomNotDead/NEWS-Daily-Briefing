@@ -1,0 +1,61 @@
+{
+  "meta": { "date_str": "mardi 15 décembre 2026", "heure": "08:00", "snapshot": "07:50", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Défensif — repli techno importé de Wall Street, dollar au plus haut depuis 21 mois",
+    "pivot": "CAC 8 180",
+    "ne_pas_lacher": "8 120",
+    "vol": "VIX ~23, nerveux avant le PPI US (14h30)"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8216,   "close_prev": 8230,   "sup1": 8180,   "sup2": 8120,   "res1": 8260,   "res2": 8300,   "biais": "baissier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25358,  "close_prev": 25316,  "sup1": 25150,  "sup2": 24950,  "res1": 25500,  "res2": 25700,  "biais": "baissier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0734, "close_prev": 1.0760, "sup1": 1.0700, "sup2": 1.0650, "res1": 1.0790, "res2": 1.0840, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 84.78,  "close_prev": 83.98,  "sup1": 83.0,   "sup2": 81.5,   "res1": 86.0,   "res2": 87.5,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3682,   "close_prev": 3690,   "sup1": 3620,   "sup2": 3550,   "res1": 3730,   "res2": 3780,   "biais": "neutre",   "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.86,   "close_prev": 4.89,   "sup1": 4.80,   "sup2": 4.72,   "res1": 4.90,   "res2": 4.97,   "biais": "detente",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.72 }, { "t": "10Y", "v": 4.86 } ],
+    "bund10y": 3.09, "oat10y": 4.42, "spread_2s10s": 14, "spread_oat_bund": 133,
+    "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 22.7 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -1.01 }, { "label": "S&P 500", "pct": -1.15 }, { "label": "Nasdaq", "pct": -1.18 },
+    { "label": "Nikkei", "pct": -0.8 }, { "label": "Brent", "pct": 0.95 }, { "label": "Or", "pct": -2.0 }
+  ],
+  "agenda": [
+    { "heure": "11:00", "evenement": "Indice de confiance ZEW (Allemagne)", "attendu": "31,0", "precedent": "35,6", "tier": 2, "evenement_du_jour": false },
+    { "heure": "14:30", "evenement": "Prix à la production PPI US (nov.)", "attendu": "−0,2 %", "precedent": "+0,3 %", "tier": 1, "evenement_du_jour": true },
+    { "heure": "14:30", "evenement": "Indice manufacturier Empire State (NY, déc.)", "attendu": "9,5", "precedent": "7,8", "tier": 2, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Énergie", "pct": null, "biais": "haussier" },
+    { "secteur": "Tech/Semis", "pct": null, "biais": "baissier" },
+    { "secteur": "Banques", "pct": null, "biais": "baissier" },
+    { "secteur": "Luxe", "pct": null, "biais": "baissier" },
+    { "secteur": "Industrie", "pct": null, "biais": "baissier" },
+    { "secteur": "Auto", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "PPI US plus doux que prévu (≤ −0,2 %)", "proba": 35, "alors": "Soulagement : le CAC rebondit vers 8 260, l'EUR/USD remonte vers 1,0790", "biais": "long" },
+    { "si": "PPI conforme (ton Fd inchangé)", "proba": 40, "alors": "Range nerveux : le CAC oscille 8 180–8 260, le dollar reste ferme", "biais": "attente" },
+    { "si": "PPI plus chaud que prévu (> 0 %)", "proba": 25, "alors": "Repli : le CAC teste 8 120, l'EUR/USD casse 1,0700, nouveaux records du dollar", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 8 300 sur le CAC avec un EUR/USD repassant 1,0790, le scénario défensif s'annule (rebond technique).",
+  "delta": [
+    { "label": "Repli techno importé de Wall Street", "direction": "down" },
+    { "label": "Dollar au plus haut depuis 21 mois", "direction": "up" },
+    { "label": "Courbe des taux US aplatie (pente +14 pb)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Journée défensive en vue. Wall Street a dévissé hier soir (Nasdaq −1,2 %) à cause des valeurs d'intelligence artificielle (Nvidia −3,1 %, résultats d'Oracle jugés décevants), et l'Asie est au plus bas depuis 3 semaines. L'Europe avait fini presque stable (CAC −0,2 %) car la baisse US est tombée après la clôture : elle risque donc de « rattraper » ce repli à l'ouverture.",
+    "pourquoi": "Deux pressions se cumulent. 1) Les technos reculent partout. 2) Le dollar est au plus haut depuis 21 mois, après une banque centrale américaine (la Fed) qui a monté ses taux le 9 décembre (4,00–4,25 %) et en promet encore deux en 2027. Un dollar cher + des taux qui montent, ça pèse mécaniquement sur les actions.",
+    "evenement": "Prix à la production aux États-Unis (PPI, inflation côté entreprises) à 14h30 : on attend −0,2 % sur le mois, après +0,3 %. C'est le thermomètre qui dira si la Fed devra vraiment monter ses taux deux fois de plus. Avant cela, l'indice de confiance allemand ZEW à 11h00.",
+    "plan_avant": "prudence, peu de convictions avant 14h30 ; l'Europe digère la baisse américaine de la nuit.",
+    "plan_apres": "si le PPI est doux, soulagement et rebond possible du CAC vers 8 260 ; s'il est chaud, le CAC peut tester 8 120 et le dollar battre de nouveaux records.",
+    "a_surveiller": "les technos / semi-conducteurs (effet Nvidia) et l'EUR/USD au contact de 1,0700, son plus bas depuis 21 mois.",
+    "overnight": "Dow −1,01 % · S&P 500 −1,15 % · Nasdaq −1,18 % · Nikkei −0,8 %. Or stable ~3 682 $, Brent +0,95 % (après la coupe saoudienne)."
+  },
+  "sources": ["Reuters", "CNBC", "Trading Economics", "Investing.com", "FXStreet"]
+}
