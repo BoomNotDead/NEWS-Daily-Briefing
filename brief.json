@@ -1,0 +1,61 @@
+{
+  "meta": { "date_str": "mercredi 16 décembre 2026", "heure": "08:00", "snapshot": "07:50", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-off généralisé — la peur d'une hausse de taux domine",
+    "pivot": "CAC 8 216",
+    "ne_pas_lacher": "8 000",
+    "vol": "VIX ≈ 25, tendu avant les ventes US (14h30)"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8124,   "close_prev": 8216,   "sup1": 8080,   "sup2": 8000,   "res1": 8216,   "res2": 8300,   "biais": "baissier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25142,  "close_prev": 25357,  "sup1": 25000,  "sup2": 24800,  "res1": 25360,  "res2": 25600,  "biais": "baissier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0743, "close_prev": 1.0755, "sup1": 1.0715, "sup2": 1.0680, "res1": 1.0800, "res2": 1.0850, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 84.0,   "close_prev": 84.4,   "sup1": 82.5,   "sup2": 80.0,   "res1": 86.0,   "res2": 88.0,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3695,   "close_prev": null,   "sup1": 3650,   "sup2": 3600,   "res1": 3720,   "res2": 3760,   "biais": "neutre",   "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.83,   "close_prev": 4.85,   "sup1": 4.75,   "sup2": 4.68,   "res1": 4.90,   "res2": 5.00,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.68 }, { "t": "10Y", "v": 4.83 } ],
+    "bund10y": 3.11, "oat10y": 4.40, "spread_2s10s": 15, "spread_oat_bund": 130,
+    "fed_funds_proba": "≈ 83 % (hausse le 27 janv.)", "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 24.6 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -1.62 }, { "label": "S&P 500", "pct": -1.30 }, { "label": "Nasdaq", "pct": -0.87 },
+    { "label": "EuroStoxx 50", "pct": -1.10 }, { "label": "Nikkei", "pct": -1.50 }, { "label": "DXY (dollar)", "pct": 0.41 }
+  ],
+  "agenda": [
+    { "heure": "08:00", "evenement": "Inflation CPI Royaume-Uni (nov.)", "attendu": "+3,7 % (annuel)", "precedent": "+3,6 %", "tier": 1, "evenement_du_jour": false },
+    { "heure": "14:30", "evenement": "Ventes au détail US (nov.)", "attendu": "0,0 %", "precedent": "+0,2 %", "tier": 2, "move_implicite": "secousse probable sur $ et taux", "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Énergie", "pct": null, "biais": "baissier" },
+    { "secteur": "Tech/Semis", "pct": null, "biais": "baissier" },
+    { "secteur": "Industrie", "pct": null, "biais": "baissier" },
+    { "secteur": "Luxe", "pct": null, "biais": "baissier" },
+    { "secteur": "Services publics", "pct": null, "biais": "baissier" },
+    { "secteur": "Banques", "pct": null, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "Ventes au détail US chaudes (> +0,2 %)", "proba": 35, "alors": "Baisse : la hausse Fed de janvier se confirme. CAC vers 8 000, EUR/USD casse 1,0715 vers 1,0680, 10 ans US vers 4,90 %. Invalidation : retour > 8 216.", "biais": "short" },
+    { "si": "Ventes conformes (≈ 0,0 %), pas de nouveau catalyseur", "proba": 45, "alors": "Range nerveux : CAC se stabilise 8 080–8 216, le VIX reflue sous 24. Invalidation : cassure de 8 080.", "biais": "attente" },
+    { "si": "Ventes faibles (< 0 %)", "proba": 20, "alors": "Détente : le marché réduit les paris de hausse Fed. CAC rebondit vers 8 216, EUR/USD remonte vers 1,0800, 10 ans US repasse sous 4,75 %. Invalidation : échec sous 8 216.", "biais": "long" }
+  ],
+  "invalidation": "Un retour du CAC au-dessus de 8 216 (clôture de lundi) avec un VIX sous 20 invaliderait le biais baissier : cela signalerait que la peur d'une hausse de taux de la Fed reflue.",
+  "delta": [
+    { "label": "Dollar au plus haut depuis 21 mois (DXY ≈ 106)", "direction": "up" },
+    { "label": "Pari d'une hausse Fed en janvier (≈ 83 %)", "direction": "up" },
+    { "label": "5e séance de baisse d'affilée pour le Dow", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Journée sous tension. Les marchés craignent que les banques centrales, Fed en tête, remontent ENCORE les taux face à une inflation qui ne redescend pas. Du coup tout baisse ensemble : Wall Street, l'Europe et l'Asie, pendant que le dollar grimpe. Le Dow a effacé tous ses gains de 2026 après 5 jours de baisse.",
+    "pourquoi": "Un indicateur d'inflation américain (les prix à la production, le « core PPI ») est sorti plus chaud que prévu hier : +0,4 % au lieu de +0,2 % attendu. Résultat, les investisseurs parient maintenant à ~83 % sur une HAUSSE des taux de la Fed fin janvier, alors qu'ils espéraient plutôt des baisses. Des taux plus hauts rendent le crédit plus cher et pèsent sur les actions, surtout la tech.",
+    "evenement": "Deux chiffres à surveiller. 8h : l'inflation au Royaume-Uni (attendue à +3,7 % sur un an, contre +3,6 %). 14h30 : les ventes au détail US de novembre (attendu 0,0 %, soit stable). Si les ventes sont fortes, cela montre un consommateur solide qui renforce le scénario « hausse des taux » — mauvais signe pour les actions.",
+    "plan_avant": "Prudence et peu de volume avant 14h30. Le marché est déjà nerveux (VIX ~25, zone de stress).",
+    "plan_apres": "Grosse réaction possible à 14h30 sur les ventes US. On regarde si le CAC reprend 8 216 (soulagement) ou casse 8 000 (accélération baissière).",
+    "a_surveiller": "le dollar (DXY ~106, au plus haut depuis 21 mois), le taux US 10 ans (4,83 %, qui reste élevé) et l'EUR/USD au plus bas depuis mars 2025 (1,0743). L'or est tiraillé entre son rôle de refuge et la pression du dollar fort. Demain : décision BCE (hausse attendue à 2,75 %).",
+    "overnight": "Wall Street en forte baisse (Dow −1,62 % · S&P 500 −1,30 % · Nasdaq −0,87 %) · Asie suit (Nikkei ≈ −1,5 %).",
+    "inflation": "core PPI US +0,4 % (nov., au-dessus des +0,2 % attendus)"
+  },
+  "sources": ["Reuters", "CNBC", "Trading Economics", "Investing.com", "Yahoo Finance", "Bloomberg"]
+}
