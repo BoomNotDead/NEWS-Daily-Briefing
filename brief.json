@@ -1,0 +1,63 @@
+{
+  "meta": { "date_str": "jeudi 17 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence avant la double salve BCE + BoE — rebond tech importé, Europe encore fragile",
+    "pivot": "CAC 8 013",
+    "ne_pas_lacher": "7 960",
+    "vol": "VIX 23,8 — se retend avant 14h15"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8013,   "close_prev": 8124,   "sup1": 7960,   "sup2": 7900,   "res1": 8080,   "res2": 8150,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 24823,  "close_prev": 25143,  "sup1": 24650,  "sup2": 24450,  "res1": 25000,  "res2": 25150,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EuroStoxx50","spot": 5949,  "close_prev": 6008,   "sup1": 5900,   "sup2": 5850,   "res1": 6010,   "res2": 6060,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0665, "close_prev": 1.0775, "sup1": 1.0640, "sup2": 1.0600, "res1": 1.0730, "res2": 1.0800, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 86.3,   "close_prev": 83.2,   "sup1": 84.0,   "sup2": 82.0,   "res1": 88.0,   "res2": 90.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3655,   "close_prev": 3715,   "sup1": 3600,   "sup2": 3550,   "res1": 3720,   "res2": 3780,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.90,   "close_prev": 4.84,   "sup1": 4.80,   "sup2": 4.72,   "res1": 4.95,   "res2": 5.00,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.71 }, { "t": "5Y", "v": 4.83 }, { "t": "10Y", "v": 4.90 } ],
+    "bund10y": 3.10, "oat10y": 4.44, "spread_2s10s": 19, "spread_oat_bund": 134,
+    "fed_funds_proba": "pas de réunion aujourd'hui",
+    "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 23.77 },
+  "cross_asset": [
+    { "label": "Nasdaq", "pct": 1.48 }, { "label": "S&P 500", "pct": 1.17 }, { "label": "Dow", "pct": 0.43 },
+    { "label": "Nikkei", "pct": 2.60 }, { "label": "Brent", "pct": 3.74 }, { "label": "Or", "pct": -1.59 }
+  ],
+  "agenda": [
+    { "heure": "13:00", "evenement": "Décision de taux Banque d'Angleterre (BoE)", "attendu": "4,25 %", "precedent": "4,00 %", "tier": 1, "evenement_du_jour": false },
+    { "heure": "14:15", "evenement": "Décision de taux BCE (taux de dépôt)", "attendu": "2,75 %", "precedent": "2,50 %", "tier": 1, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech/Semis", "pct": 0.12, "biais": "haussier" },
+    { "secteur": "Auto", "pct": -2.21, "biais": "baissier" },
+    { "secteur": "Luxe/Conso", "pct": -1.83, "biais": "baissier" },
+    { "secteur": "Banques", "pct": -1.50, "biais": "baissier" },
+    { "secteur": "Santé", "pct": -0.61, "biais": "baissier" },
+    { "secteur": "Énergie", "pct": -0.21, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "BCE ferme (hausse + projections d'inflation 2027 relevées, ton dur)", "proba": 35, "alors": "EUR/USD rebondit vers 1,0730 ; CAC cale sous 8 080 et risque un retour vers 7 960", "biais": "short" },
+    { "si": "BCE conforme (hausse +25 pb, ton neutre, projections stables)", "proba": 45, "alors": "Soulagement : le CAC tente 8 080 porté par Wall Street, l'euro se stabilise autour de 1,0665", "biais": "attente" },
+    { "si": "BCE prudente (hausse mais signal de pause pour 2027)", "proba": 20, "alors": "L'euro décroche sous 1,0640, les actions rebondissent, le CAC vise 8 150", "biais": "long" }
+  ],
+  "invalidation": "Au-dessus de 4,95 % sur le taux US 10 ans, le rebond des actions importé des États-Unis s'essouffle et le dollar repart à l'assaut de ses plus hauts.",
+  "delta": [
+    { "label": "Dollar au plus haut depuis 21 mois (DXY 106,6)", "direction": "up" },
+    { "label": "Pétrole en flambée (attaques de tankers dans le Golfe)", "direction": "up" },
+    { "label": "Taux US 10 ans qui se retend (4,90 %)", "direction": "up" }
+  ],
+  "condense": {
+    "idee": "Journée à deux vitesses. Cette nuit, les valeurs techno/puces ont bondi (Nasdaq +1,48 %, Nikkei +2,6 %) sur l'espoir d'une reprise des ventes de puces à la Chine. Mais l'Europe a chuté hier (le luxe massacré, Kering -6 %). Ce matin, DEUX banques centrales décident de leurs taux : Angleterre (13h) et zone euro (14h15), toutes deux attendues en HAUSSE. Avant 14h15 : coup de pouce importé mais prudence.",
+    "pourquoi": "On est dans un monde rare où l'inflation (zone euro 3,7 %) ne descend pas assez vite et où les banques centrales MONTENT encore les taux. Le pétrole flambe (Brent ~86 $ après des attaques de navires dans le Golfe), ce qui ravive l'inflation et pousse les banques centrales à rester dures. Résultat : le dollar est au plus haut depuis près de 2 ans, l'euro au plus bas (1,0665).",
+    "evenement": "Double décision de taux. La Banque d'Angleterre (13h, heure de Paris) est attendue à 4,25 % (contre 4,00 %) et la BCE (14h15) à 2,75 % (contre 2,50 %), sa 3e hausse de l'année, avec de nouvelles prévisions économiques. La hausse est déjà « dans les prix » : ce qui comptera, c'est le TON de la BCE et ses prévisions d'inflation 2027, pas le chiffre lui-même.",
+    "plan_avant": "Peu de conviction. Le CAC peut tenter un rebond technique vers 8 080, porté par Wall Street, mais plafonné à l'approche de 14h15.",
+    "plan_apres": "Pic de volatilité après 14h15. On regarde si le CAC casse 7 960 (signal faible) ou franchit 8 080 (reprise). Sur l'euro : au-dessus de 1,0730 = BCE jugée dure ; sous 1,0640 = le dollar reste roi.",
+    "a_surveiller": "Le ton de la conférence de Mme Lagarde (14h45), le pétrole (Brent qui monte) et le luxe (Kering) encore fragile après la chute d'hier.",
+    "overnight": "Wall Street en hausse (Nasdaq +1,48 % · S&P 500 +1,17 % · Dow +0,43 %) · Nikkei +2,6 % · puces en forte hausse (AMD +9,3 %).",
+    "inflation": "3,7 %"
+  },
+  "sources": ["Reuters", "TradingEconomics", "CNBC", "FXStreet", "Investing.com"]
+}
