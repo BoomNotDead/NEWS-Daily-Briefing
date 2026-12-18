@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "vendredi 18 décembre 2026", "heure": "08:00", "snapshot": "07:50", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Rebond tech à confirmer — les actions montent, les taux freinent",
+    "pivot": "CAC 8 075",
+    "ne_pas_lacher": "8 010",
+    "vol": "VIX retombé à 20,4 · vendredi des « 4 sorcières » : volumes gonflés au fixing du soir"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8074,   "close_prev": 8012,   "sup1": 8010,   "sup2": 7930,   "res1": 8130,   "res2": 8200,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25175,  "close_prev": 24823,  "sup1": 24900,  "sup2": 24600,  "res1": 25400,  "res2": 25650,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0728, "close_prev": 1.0742, "sup1": 1.0700, "sup2": 1.0650, "res1": 1.0780, "res2": 1.0830, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 83.2,   "close_prev": 82.2,   "sup1": 81.0,   "sup2": 79.5,   "res1": 84.5,   "res2": 86.5,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3696,   "close_prev": 3662,   "sup1": 3640,   "sup2": 3600,   "res1": 3730,   "res2": 3780,   "biais": "neutre",   "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 4.98,   "close_prev": 4.90,   "sup1": 4.90,   "sup2": 4.80,   "res1": 5.05,   "res2": 5.15,   "biais": "hausse",   "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.80 }, { "t": "5Y", "v": 4.88 }, { "t": "10Y", "v": 4.98 } ],
+    "bund10y": 3.18, "oat10y": 4.45, "spread_2s10s": 18, "spread_oat_bund": 127,
+    "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 20.38 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 2.21 }, { "label": "S&P 500", "pct": 3.19 }, { "label": "Nasdaq", "pct": 4.14 },
+    { "label": "Nvidia", "pct": 12.0 }, { "label": "Nikkei", "pct": 1.2 }, { "label": "Hang Seng", "pct": 0.9 }
+  ],
+  "agenda": [
+    { "heure": "00:30", "evenement": "Inflation (CPI) Japon — novembre", "attendu": "2,6 %", "precedent": "2,2 %", "tier": 1, "evenement_du_jour": false },
+    { "heure": "04:00", "evenement": "Décision de taux Banque du Japon (BoJ)", "attendu": "1,50 %", "precedent": "1,25 %", "tier": 1, "evenement_du_jour": true },
+    { "heure": "14:30", "evenement": "Balance des paiements courants US — T3", "attendu": "−324 Mds $", "precedent": "−246 Mds $", "tier": 2, "evenement_du_jour": false },
+    { "heure": "16:00", "evenement": "Confiance du consommateur (U. Michigan) — décembre", "attendu": "55,8", "precedent": "55,7", "tier": 2, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Tech / Semis", "pct": 3.4, "biais": "haussier" }, { "secteur": "Luxe", "pct": 0.9, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": 1.1, "biais": "haussier" }, { "secteur": "Industrie", "pct": 0.7, "biais": "haussier" },
+    { "secteur": "Banques", "pct": 0.4, "biais": "neutre" }, { "secteur": "Défensives (santé/conso)", "pct": 0.1, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "Le rebond tient (l'appétit pour le risque l'emporte)", "proba": 45, "alors": "Hausse : CAC vers 8 130 puis 8 200, DAX teste 25 400", "biais": "long" },
+    { "si": "Digestion / range nerveux (jour des « 4 sorcières »)", "proba": 35, "alors": "Range 8 010–8 130, volumes gonflés, pas de direction nette avant le fixing du soir", "biais": "attente" },
+    { "si": "Les taux près de 5 % cassent l'ambiance", "proba": 20, "alors": "Baisse : CAC repasse sous 8 010 vers 7 930, EUR/USD < 1,0700", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,05 % sur le taux US 10 ans (et un dollar DXY qui enfonce 106,5), le rebond des actions perd son carburant : la hausse des taux redevient le seul sujet.",
+  "delta": [
+    { "label": "Rebond violent de la tech (Nvidia +12 %)", "direction": "up" },
+    { "label": "Taux US 10 ans qui tutoie les 5 %", "direction": "up" },
+    { "label": "Volatilité (VIX) qui s'effondre : 23,8 → 20,4", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Grand écart : Wall Street vient de signer sa 2e plus forte hausse de l'année (Nasdaq +4,1 %, Nvidia +12 %), un énorme rebond de rattrapage sur la tech et les puces massacrées ces derniers jours. Mais ce rebond va à contre-courant des banques centrales : hier la BCE a monté ses taux, la BoE a failli le faire (4 voix contre 5), et cette nuit la Banque du Japon a relevé les siens au plus haut depuis 31 ans. Les actions montent donc pendant que le taux US à 10 ans frôle les 5 %. L'Europe est attendue en hausse à l'ouverture, mais c'est vendredi des « 4 sorcières » (jour d'expiration des options et futures) : volumes gonflés et séance possiblement nerveuse.",
+    "pourquoi": "Les investisseurs rachètent à bon compte les valeurs techno massacrées (Nvidia, semi-conducteurs) : c'est un rebond de « soulagement », pas un feu vert sur l'économie. La preuve : au même moment, le prix de l'argent (les taux d'intérêt) continue de monter un peu partout, parce que l'inflation reste collante (3,7 % aux US en novembre, loin des 2 % visés).",
+    "evenement": "Cette nuit, la Banque du Japon (BoJ) a relevé son taux de 1,25 % à 1,50 %, son plus haut niveau depuis 31 ans, et laisse la porte ouverte à d'autres hausses. C'est le signe d'une époque inhabituelle : il y a un an tout le monde attendait des BAISSES de taux ; aujourd'hui les grandes banques centrales les REMONTENT face à une inflation qui ne cède pas. Côté US, peu de chiffres majeurs : attention à la confiance du consommateur (16h) et surtout à l'expiration des « 4 sorcières » en fin de séance.",
+    "plan_avant": "Ouverture européenne attendue en hausse après Wall Street et l'Asie (Nikkei +1,2 %). Tant que le CAC tient 8 010, le biais reste au rebond vers 8 130.",
+    "plan_apres": "Surveiller la clôture : jour d'expiration (« 4 sorcières ») = gros volumes et mouvements parfois brusques sans vraie signification. On regarde si le CAC confirme au-dessus de 8 130 (le rebond se prolonge) ou retombe sous 8 010 (le soufflé retombe).",
+    "a_surveiller": "Le taux US à 10 ans : tant qu'il reste sous 5 %, les actions respirent ; au-dessus, la hausse des taux reprend la main. Et le dollar, au plus haut depuis 21 mois (DXY ~106), qui pèse sur l'euro (EUR/USD ~1,073).",
+    "overnight": "Wall Street en feu : S&P +3,2 %, Nasdaq +4,1 %, Nvidia +12 %. L'Asie suit : Nikkei +1,2 %, Hang Seng +0,9 %.",
+    "inflation": "3,7 %"
+  },
+  "sources": ["CNBC", "Reuters", "FXStreet", "Boursorama", "Trading Economics", "Investing.com"]
+}
