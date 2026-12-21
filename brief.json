@@ -1,0 +1,64 @@
+{
+  "meta": { "date_str": "lundi 21 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-on tech prudent — momentum haussier malgré une Fed qui penche vers la hausse",
+    "pivot": "CAC 8 166",
+    "ne_pas_lacher": "8 080",
+    "vol": "VIX 17,4, au plus bas depuis le 4 nov. — calme avant le PCE de mercredi"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",      "spot": 8166,   "close_prev": 8074,   "sup1": 8080,   "sup2": 8000,   "res1": 8230,   "res2": 8300,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",         "spot": 25479,  "close_prev": 25176,  "sup1": 25200,  "sup2": 25000,  "res1": 25650,  "res2": 25850,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EuroStoxx 50","spot": 6125,   "close_prev": 6052,   "sup1": 6060,   "sup2": 6000,   "res1": 6180,   "res2": 6250,   "biais": "haussier", "decimals": 0 },
+    { "actif": "S&P 500",     "spot": 7301,   "close_prev": 7196,   "sup1": 7230,   "sup2": 7150,   "res1": 7360,   "res2": 7420,   "biais": "haussier", "decimals": 0 },
+    { "actif": "Nasdaq",      "spot": 24888,  "close_prev": 24420,  "sup1": 24600,  "sup2": 24300,  "res1": 25100,  "res2": 25400,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",     "spot": 1.0679, "close_prev": 1.0672, "sup1": 1.0660, "sup2": 1.0600, "res1": 1.0720, "res2": 1.0770, "biais": "baissier", "decimals": 4 },
+    { "actif": "DXY",         "spot": 106.45, "close_prev": 106.05, "sup1": 106.00, "sup2": 105.50, "res1": 106.65, "res2": 107.00, "biais": "haussier", "decimals": 2 },
+    { "actif": "Brent",       "spot": 88.2,   "close_prev": 89.6,   "sup1": 86.5,   "sup2": 85.0,   "res1": 90.0,   "res2": 92.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",          "spot": 3675,   "close_prev": 3734,   "sup1": 3620,   "sup2": 3550,   "res1": 3720,   "res2": 3780,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans",   "spot": 4.98,   "close_prev": 4.99,   "sup1": 4.90,   "sup2": 4.80,   "res1": 5.00,   "res2": 5.10,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.81 }, { "t": "10Y", "v": 4.98 } ],
+    "bund10y": 3.18, "oat10y": 4.52, "spread_2s10s": 17, "spread_oat_bund": 134
+  },
+  "volatilite": { "vix": 17.39 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 1.23 }, { "label": "S&P 500", "pct": 1.46 }, { "label": "Nasdaq", "pct": 1.92 },
+    { "label": "Nikkei", "pct": 1.3 }, { "label": "Hang Seng", "pct": 0.9 }, { "label": "Brent", "pct": -1.6 }, { "label": "Or", "pct": -1.6 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Pas de publication majeure aujourd'hui (lundi de pré-fêtes)", "tier": 3, "evenement_du_jour": true },
+    { "heure": "mer. 14:30", "evenement": "Inflation PCE US (novembre, cœur hors alimentation/énergie)", "attendu": "+0,2 % m/m", "precedent": "+0,3 % m/m", "tier": 1, "evenement_du_jour": false },
+    { "heure": "mer. 14:30", "evenement": "PIB US T3 (3e estimation, annualisé)", "attendu": "4,3 %", "precedent": "4,3 %", "tier": 2, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Tech / Semis", "pct": null, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "haussier" },
+    { "secteur": "Communication (US)", "pct": 2.58, "biais": "haussier" },
+    { "secteur": "Automobile", "pct": null, "biais": "baissier" },
+    { "secteur": "Aéronautique", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Le momentum tech tient et le marché garde ses gains", "proba": 50, "alors": "Hausse : CAC prolonge vers 8 230 puis 8 300 ; Nasdaq garde 24 600. Invalidation sous 8 080.", "biais": "long" },
+    { "si": "Lundi creux de pré-fêtes, volumes faibles, consolidation", "proba": 30, "alors": "Range : le CAC oscille 8 080–8 230, la volatilité reste écrasée. Pas de signal.", "biais": "attente" },
+    { "si": "Prise de bénéfices et le 10 ans US repasse 5,00 %", "proba": 20, "alors": "Baisse : CAC teste 8 080 puis 8 000 ; EUR/USD casse 1,0660 vers 1,0600. Invalidation au-dessus de 8 230.", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,00 % sur le taux US 10 ans ET sous 1,0660 sur l'EUR/USD, le scénario « rallye malgré la Fed » se fragilise : un dollar encore plus haut redevient un frein direct pour les actions.",
+  "delta": [
+    { "label": "Dollar (DXY) au plus haut depuis mars 2025", "direction": "up" },
+    { "label": "Pari d'une hausse de taux Fed en janvier (~83 %)", "direction": "up" },
+    { "label": "VIX au plus bas depuis le 4 novembre", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Les marchés prolongent un fort rallye porté par la tech : Wall Street a signé vendredi sa meilleure série de 3 séances depuis avril 2025, et l'Asie suit ce lundi (Nikkei +1,3 %). Le paradoxe du jour : cette hausse se fait alors que la banque centrale US (la Fed) penche désormais vers une HAUSSE des taux en janvier, que le taux à 10 ans frôle 5 % et que le dollar est au plus haut depuis 20 mois. Aujourd'hui, lundi de pré-fêtes, il n'y a aucun chiffre majeur : le vrai test de la semaine est mercredi.",
+    "pourquoi": "La tech et l'IA tirent tout : Anthropic a dépassé 2 000 milliards $ de valeur avant son entrée dans l'indice Nasdaq-100, et les valeurs de semi-conducteurs (puces) ont rebondi. Ajoutez la saisonnalité de fin d'année (le « rallye du Père Noël ») et la fin de la séance des « 4 sorcières » (expiration géante d'options) vendredi, qui libère de la pression : le VIX, l'indice de la peur, a chuté de 25 % sur la semaine.",
+    "evenement": "Rien de majeur ce lundi. L'événement de la semaine est mercredi 23/12 à 14h30 : l'inflation PCE de novembre. Le PCE est l'indicateur d'inflation PRÉFÉRÉ de la Fed (plus que le CPI) : c'est lui qui guide ses décisions de taux. On attend un cœur à +0,2 % sur le mois, en léger ralentissement (contre +0,3 % le mois d'avant).",
+    "plan_avant": "séance calme et peu de catalyseur. On regarde surtout si le momentum tient sans s'emballer, dans des volumes réduits d'avant-fêtes.",
+    "plan_apres": "le juge de paix, c'est le PCE de mercredi. Au-dessus des attentes : le pari d'une hausse Fed se renforce, le dollar monte encore et le rallye peut caler. En ligne ou en dessous : le risk-on reprend la main.",
+    "a_surveiller": "le taux US 10 ans (collé à 5 %, seuil clé), le dollar (DXY 106,5, au plus haut depuis mars 2025) et le pétrole (Brent ~88 $, en hausse de ~5 % sur la semaine à cause d'attaques de pétroliers au Moyen-Orient).",
+    "overnight": "Vendredi : Dow +1,23 % · S&P 500 +1,46 % · Nasdaq +1,92 % (meilleure série de 3 jours depuis avril 2025). Asie ce lundi : Nikkei +1,3 % · Hang Seng +0,9 %.",
+    "inflation": "3,7 % attendu sur un an (PCE de novembre, mercredi)"
+  },
+  "sources": ["Reuters", "CNBC", "Trading Economics", "WorldGovernmentBonds", "Investing.com"]
+}
