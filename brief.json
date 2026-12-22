@@ -1,0 +1,57 @@
+{
+  "meta": { "date_str": "mardi 22 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Hausse fragile — rallye de Noël sous contrainte de taux (10 ans US > 5 %)",
+    "pivot": "CAC 8 200",
+    "ne_pas_lacher": "8 150",
+    "vol": "VIX bas (~17), calme trompeur avant le PCE de mercredi"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8221.56, "close_prev": 8154.70, "sup1": 8150,  "sup2": 8080,  "res1": 8280,   "res2": 8350,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 25787,   "close_prev": 25466,   "sup1": 25500, "sup2": 25200, "res1": 26000,  "res2": 26200,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0687,  "close_prev": 1.0665,  "sup1": 1.0640,"sup2": 1.0600,"res1": 1.0720, "res2": 1.0760, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.46,   "close_prev": 90.10,   "sup1": 89.0,  "sup2": 87.5,  "res1": 91.5,   "res2": 93.0,   "biais": "neutre",   "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3635,    "close_prev": 3657,    "sup1": 3580,  "sup2": 3520,  "res1": 3700,   "res2": 3760,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.01,    "close_prev": 4.98,    "sup1": 4.95,  "sup2": 4.88,  "res1": 5.05,   "res2": 5.12,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.81 }, { "t": "10Y", "v": 5.01 } ],
+    "bund10y": 3.18, "oat10y": 4.48, "spread_2s10s": 20, "spread_oat_bund": 130,
+    "fed_funds_proba": "67 % (hausse en janvier)", "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 17.0 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.45 }, { "label": "S&P 500", "pct": 0.66 }, { "label": "Nasdaq", "pct": 0.52 },
+    { "label": "Nikkei", "pct": 1.58 }, { "label": "Hang Seng", "pct": 0.33 }, { "label": "Or", "pct": -0.60 }
+  ],
+  "agenda": [
+    { "heure": "16:00", "evenement": "Confiance des consommateurs US (Conference Board)", "attendu": "101,6", "precedent": "103,3", "tier": 2, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech/Semis", "pct": 1.5, "biais": "haussier" }, { "secteur": "Défense", "pct": 1.2, "biais": "haussier" },
+    { "secteur": "Banques", "pct": 0.8, "biais": "haussier" }, { "secteur": "Énergie", "pct": 0.3, "biais": "neutre" },
+    { "secteur": "Luxe", "pct": -0.4, "biais": "baissier" }, { "secteur": "Automobile", "pct": -0.3, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Le rallye continue, le 10 ans US reste sous 5,05 %", "proba": 40, "alors": "Hausse : CAC vise 8 280 puis 8 350 ; invalidation sous 8 150", "biais": "long" },
+    { "si": "Range d'attente avant le PCE de mercredi, volumes faibles", "proba": 40, "alors": "Calme : CAC coince entre 8 150 et 8 280, le VIX reste ~17", "biais": "attente" },
+    { "si": "Le 10 ans casse 5,05 % ou la confiance conso déçoit nettement", "proba": 20, "alors": "Baisse : CAC repasse sous 8 150 vers 8 080 ; EUR/USD < 1,0640", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,05 % sur le taux US 10 ans, le scénario « rallye de fin d'année » s'essouffle et les actions décrochent.",
+  "delta": [
+    { "label": "Taux US 10 ans repasse au-dessus de 5 %", "direction": "up" },
+    { "label": "Dollar au plus haut depuis 21 mois (DXY ~106,3)", "direction": "up" },
+    { "label": "Or sous pression avec le dollar fort", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Fin d'année à deux visages. D'un côté, les taux longs américains sont repassés au-dessus de 5 % et le dollar est au plus haut depuis près de deux ans : le marché parie que la Fed va ENCORE monter ses taux en janvier. De l'autre, les actions montent pour la 4e séance d'affilée, portées par la tech (rallye de Noël). Cette contradiction tient tant que le 10 ans ne s'envole pas ; le vrai juge de paix sera l'inflation PCE de mercredi.",
+    "pourquoi": "La Fed a relevé ses taux le 9 décembre (fourchette 4,00-4,25 %) et répète qu'elle n'en a pas fini avec l'inflation. Conséquence : les obligations rapportent plus (taux en hausse), le dollar grimpe, et l'euro comme l'or en souffrent.",
+    "evenement": "Aujourd'hui, un seul chiffre à 16h00 (Paris) : la confiance des consommateurs américains (indice Conference Board), attendue à 101,6 contre 103,3 le mois dernier. C'est mineur. Le gros morceau, c'est l'inflation PCE DEMAIN (mercredi).",
+    "plan_avant": "Volumes faibles (semaine de Noël), peu de direction. On surveille le taux US 10 ans : tant qu'il reste sous 5,05 %, le rallye tient.",
+    "plan_apres": "Après 16h, réaction au chiffre de confiance, mais surtout on se prépare au PCE de demain. Un PCE « core » à 0,2 % (attendu) calmerait les taux ; au-dessus, le pari d'une hausse Fed en janvier se renforce et pèse sur les actions.",
+    "a_surveiller": "Le taux US 10 ans (seuil clé 5,05 %), le dollar (EUR/USD autour de 1,0685) et l'or qui recule avec le dollar fort.",
+    "overnight": "Wall Street en hausse : Dow +0,45 % · S&P 500 +0,66 % (7 349) · Nasdaq +0,52 % (25 017). Asie : Nikkei +1,58 %, Hang Seng +0,3 %.",
+    "inflation": "3,3 % (PCE core)"
+  },
+  "sources": ["Boursorama", "CNBC", "FXEmpire", "TradingEconomics", "Reuters"]
+}
