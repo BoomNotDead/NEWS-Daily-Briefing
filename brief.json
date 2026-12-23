@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "mercredi 23 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Attentisme tendu avant le PCE — rotation défensive hors tech",
+    "pivot": "CAC 8 267",
+    "ne_pas_lacher": "8 200",
+    "vol": "VIX bas (17,3) mais pic possible à 14:30"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8267,   "close_prev": 8222,   "sup1": 8200,   "sup2": 8130,   "res1": 8320,   "res2": 8380,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 25951,  "close_prev": 25786,  "sup1": 25700,  "sup2": 25500,  "res1": 26100,  "res2": 26300,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0700, "close_prev": 1.0710, "sup1": 1.0650, "sup2": 1.0600, "res1": 1.0760, "res2": 1.0820, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 93.9,   "close_prev": 90.6,   "sup1": 90.0,   "sup2": 87.5,   "res1": 96.0,   "res2": 98.5,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3596,   "close_prev": 3618,   "sup1": 3550,   "sup2": 3500,   "res1": 3650,   "res2": 3700,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.01,   "close_prev": 5.00,   "sup1": 4.95,   "sup2": 4.90,   "res1": 5.05,   "res2": 5.10,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.85 }, { "t": "5Y", "v": 4.88 }, { "t": "10Y", "v": 5.01 } ],
+    "bund10y": 3.22, "oat10y": 4.56, "spread_2s10s": 16, "spread_oat_bund": 130,
+    "fed_funds_proba": "82,7 %", "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 17.3 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -0.04 }, { "label": "S&P 500", "pct": -0.42 }, { "label": "Nasdaq", "pct": -1.08 },
+    { "label": "Nikkei", "pct": -1.3 }, { "label": "Brent", "pct": 3.6 }, { "label": "Or", "pct": -0.61 }
+  ],
+  "agenda": [
+    { "heure": "14:30", "evenement": "Inflation PCE cœur US (novembre)", "attendu": "+0,2 % m/m · 3,3 % sur un an", "precedent": "+0,3 % m/m · 3,3 % sur un an", "tier": 1, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Automobile",  "pct": 1.8,  "biais": "haussier" },
+    { "secteur": "Assurance",   "pct": 1.5,  "biais": "haussier" },
+    { "secteur": "Énergie",     "pct": 1.2,  "biais": "haussier" },
+    { "secteur": "Banques",     "pct": 1.0,  "biais": "haussier" },
+    { "secteur": "Défense",     "pct": 0.9,  "biais": "haussier" },
+    { "secteur": "Tech/Semis",  "pct": -1.6, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "PCE chaud (+0,3 % ou 3,4 % an)", "proba": 35, "alors": "Risk-off : CAC teste 8 200 puis 8 130, 10 ans US vers 5,10 %, dollar plus fort", "biais": "short" },
+    { "si": "PCE en ligne (+0,2 % · 3,3 %)", "proba": 45, "alors": "Soulagement modéré : range 8 230–8 320, la volatilité retombe après 14:30", "biais": "attente" },
+    { "si": "PCE mou (+0,1 % ou 3,2 %)", "proba": 20, "alors": "Détente : CAC vise 8 380, 10 ans US repasse sous 5 %, la tech rebondit", "biais": "long" }
+  ],
+  "invalidation": "Au-dessus de 5,10 % sur le taux US 10 ans, la pression sur les actions s'intensifie et le scénario de range saute.",
+  "delta": [
+    { "label": "Pétrole bondit (+3,6 %, attaques de pétroliers)", "direction": "up" },
+    { "label": "Taux US 10 ans au-dessus de 5 %", "direction": "up" },
+    { "label": "Tech/semis sous pression (loi US sur les puces)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Journée sous tension avant un seul rendez-vous : l'inflation américaine (PCE) à 14:30. Hier l'Europe a monté (CAC +0,55 %, DAX +0,64 %) parce que les investisseurs ont tourné le dos à la tech pour acheter banques, autos et énergie. Mais aux États-Unis la tech a chuté. Le marché retient son souffle : ce chiffre décide si la banque centrale US remonte encore ses taux en janvier.",
+    "pourquoi": "Le pétrole bondit de +3,6 % (attaques de pétroliers au Moyen-Orient) : hausse du pétrole = plus d'inflation à venir. Résultat : les taux US restent au-dessus de 5 % et le dollar est au plus haut depuis un an. Tout pousse la banque centrale à rester ferme.",
+    "evenement": "Inflation PCE cœur de novembre, à 14:30 (heure de Paris). C'est le thermomètre d'inflation préféré de la Fed et le DERNIER de 2026. On attend +0,2 % sur le mois (après +0,3 %). Un chiffre trop chaud (+0,3 % ou plus) rendrait quasi certaine une nouvelle hausse de taux en janvier.",
+    "plan_avant": "peu de mouvement, positions légères : personne ne veut être exposé avant le chiffre de 14:30.",
+    "plan_apres": "gros pic possible. On regarde si le CAC casse 8 200 (signal baissier) ou franchit 8 320 (signal haussier).",
+    "a_surveiller": "la tech/semi-conducteurs (ASML, BE Semi −3 % hier sur la loi US puces), le pétrole, et le taux US 10 ans autour de 5 %.",
+    "overnight": "Nasdaq −1,08 % · indice des puces (SOX) −4,57 % · Nikkei −1,3 % · Hang Seng +2,1 %.",
+    "inflation": "3,3 %"
+  },
+  "sources": ["Reuters", "CNBC", "TradingEconomics", "Investing.com", "FXStreet"]
+}
