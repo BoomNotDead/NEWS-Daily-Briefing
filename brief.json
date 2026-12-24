@@ -1,0 +1,57 @@
+{
+  "meta": { "date_str": "jeudi 24 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-on de fin d'année — mais sous tension des taux (10 ans US à 5 %)",
+    "pivot": "CAC 8 356",
+    "ne_pas_lacher": "8 300",
+    "vol": "VIX très bas (15,7) — complaisance"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8355.68,  "close_prev": 8267.09,  "sup1": 8300,   "sup2": 8250,   "res1": 8400,   "res2": 8450,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 26305.62, "close_prev": 25951.22, "sup1": 26000,  "sup2": 25800,  "res1": 26500,  "res2": 26700,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0678,   "close_prev": 1.0703,   "sup1": 1.0663, "sup2": 1.0600, "res1": 1.0730, "res2": 1.0780, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.7,     "close_prev": 93.9,     "sup1": 89.0,   "sup2": 87.0,   "res1": 93.0,   "res2": 95.0,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3600,     "close_prev": null,     "sup1": 3550,   "sup2": 3480,   "res1": 3660,   "res2": 3720,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.02,     "close_prev": 5.01,     "sup1": 4.95,   "sup2": 4.88,   "res1": 5.05,   "res2": 5.12,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.86 }, { "t": "5Y", "v": 4.87 }, { "t": "10Y", "v": 5.02 } ],
+    "bund10y": 3.26, "oat10y": 4.52, "spread_2s10s": 16, "spread_oat_bund": 126,
+    "fed_funds_proba": "≈ 85 % de hausse le 27 janv."
+  },
+  "volatilite": { "vix": 15.68 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.65 }, { "label": "S&P 500", "pct": 0.82 }, { "label": "Nasdaq", "pct": 1.14 },
+    { "label": "Nikkei", "pct": 0.5 }, { "label": "Hang Seng", "pct": -0.1 }, { "label": "Brent", "pct": -3.4 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Pas de publication majeure aujourd'hui — séance écourtée (veille de Noël)", "tier": 3, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech/Semis", "pct": 2.0, "biais": "haussier" }, { "secteur": "Auto", "pct": 1.2, "biais": "haussier" },
+    { "secteur": "Industrie", "pct": 1.3, "biais": "haussier" }, { "secteur": "Banques", "pct": 1.0, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": 0.3, "biais": "neutre" }, { "secteur": "Énergie", "pct": -1.5, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Le rally de fin d'année continue (flux + liquidité fine)", "proba": 50, "alors": "CAC grignote vers 8 400 (puis 8 450) ; DAX vise 26 500 ; VIX reste sous 17", "biais": "long" },
+    { "si": "Séance plate de veille de Noël (volumes très faibles)", "proba": 35, "alors": "Range étroit 8 300–8 400 sur le CAC, peu de direction, on patiente", "biais": "attente" },
+    { "si": "Les taux US repassent > 5,05 % et le dollar accélère", "proba": 15, "alors": "Prises de bénéfices : CAC revient sur 8 300, EUR/USD casse 1,0663", "biais": "short" }
+  ],
+  "invalidation": "Au-dessus de 5,05–5,10 % sur le taux US 10 ans (et DXY > 107), le coussin qui porte le rally d'actions se fissure : le melt-up devient vulnérable.",
+  "delta": [
+    { "label": "Dow repasse au-dessus de 50 000", "direction": "up" },
+    { "label": "VIX écrasé, plus bas depuis le 13 octobre", "direction": "down" },
+    { "label": "10 ans US collé à 5 %, hausse Fed de janvier ~85 %", "direction": "up" }
+  ],
+  "condense": {
+    "idee": "Ambiance « risk-on » de fin d'année : hier Wall Street a rebondi fort (le Dow repasse au-dessus de 50 000) et l'indice de la peur (VIX) s'est effondré à son plus bas depuis la mi-octobre. Attention au décalage : au même moment, les taux US sont collés à 5 % et le marché parie à ~85 % sur une HAUSSE de la Fed le 27 janvier. Normalement ça pèse sur les actions ; là, les flux de fin d'année et le rebond des puces l'emportent. Séance écourtée aujourd'hui (veille de Noël), très peu de volume.",
+    "pourquoi": "L'inflation américaine est repartie à la hausse (PCE cœur ≈ 3,4 %) : la Fed ne baisse plus ses taux, elle pourrait même les RE-monter. D'où un dollar au plus haut depuis ~2 ans et un taux à 10 ans à 5 %. Mais le pétrole qui chute (-3 %, Trump calme le jeu sur l'Iran) et le rebond des semi-conducteurs (Nvidia +4 %) rassurent les actions à court terme.",
+    "evenement": "Rien de majeur au programme aujourd'hui : séance écourtée de veille de Noël (Bourse de Paris clôture vers 14h05, Wall Street vers 19h heure de Paris). Les inscriptions hebdo au chômage US sont déjà sorties hier.",
+    "plan_avant": "Volumes très faibles, direction molle : aucune raison de forcer un mouvement dans un marché quasi vide. On laisse courir et on ne « chasse » pas une cassure peu fiable.",
+    "plan_apres": "Repères : tant que le CAC tient 8 300, le biais reste constructif ; au-dessus de 8 400 le rally reprend. Côté obligataire, le vrai signal d'alerte serait un 10 ans US au-dessus de 5,05–5,10 %.",
+    "a_surveiller": "Les taux US 10 ans (5 %), le dollar (DXY ≈ 106, plus haut depuis ~2 ans) et le pétrole. Si les taux montent encore, la fête des actions peut s'arrêter net.",
+    "overnight": "Dow +0,65 % (>50 000) · S&P +0,82 % · Nasdaq +1,14 % · Nikkei +0,5 % · Brent -3,4 %.",
+    "inflation": "PCE cœur ≈ 3,4 % (US, en hausse)"
+  },
+  "sources": ["Reuters", "CNBC", "Investing.com", "TradingEconomics", "CME FedWatch"]
+}
