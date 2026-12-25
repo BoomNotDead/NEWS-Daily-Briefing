@@ -1,0 +1,55 @@
+{
+  "meta": { "date_str": "vendredi 25 décembre 2026", "heure": "08:00", "snapshot": "clôture 24/12", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-on de fin d'année (trêve USA-Chine) — mais plafonné par un 10 ans US à 5 %",
+    "pivot": "CAC 8 382",
+    "ne_pas_lacher": "8 300",
+    "vol": "VIX au plancher (14,8) — complaisance de fête"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8382.20, "close_prev": 8355,   "sup1": 8320,   "sup2": 8260,   "res1": 8440,   "res2": 8500,   "biais": "haussier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 26305,   "close_prev": 25939,  "sup1": 26000,  "sup2": 25600,  "res1": 26600,  "res2": 26900,  "biais": "haussier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0688,  "close_prev": 1.0695, "sup1": 1.0640, "sup2": 1.0600, "res1": 1.0740, "res2": 1.0800, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.80,   "close_prev": 90.65,  "sup1": 88.0,   "sup2": 85.5,   "res1": 92.5,   "res2": 95.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3647,    "close_prev": 3619,   "sup1": 3580,   "sup2": 3500,   "res1": 3700,   "res2": 3780,   "biais": "haussier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.03,    "close_prev": 5.01,   "sup1": 4.95,   "sup2": 4.85,   "res1": 5.10,   "res2": 5.20,   "biais": "tendu",    "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.86 }, { "t": "10Y", "v": 5.03 } ],
+    "bund10y": 3.26, "oat10y": 4.56, "spread_2s10s": 17, "spread_oat_bund": 130
+  },
+  "volatilite": { "vix": 14.82 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.86 }, { "label": "Or", "pct": 0.78 }, { "label": "S&P 500", "pct": 0.71 },
+    { "label": "Nikkei", "pct": 0.70 }, { "label": "Nasdaq", "pct": 0.63 }, { "label": "Hang Seng", "pct": 0.46 },
+    { "label": "Brent", "pct": 0.17 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Marchés fermés (Noël) : Paris, Francfort, Wall Street, Londres, Hong Kong — aucune publication macro", "tier": 3, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Banques", "pct": null, "biais": "haussier" },
+    { "secteur": "Auto", "pct": null, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": null, "biais": "haussier" },
+    { "secteur": "Industrie", "pct": null, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "haussier" },
+    { "secteur": "Tech/Semis", "pct": null, "biais": "baissier" }
+  ],
+  "invalidation": "Au-dessus de 5,10 % sur le taux US 10 ans, le rally de fin d'année cale : les actions, la tech en tête, décrochent malgré la trêve commerciale.",
+  "delta": [
+    { "label": "Trêve commerciale USA-Chine prolongée de 6 mois", "direction": "up" },
+    { "label": "Rendement du 10 ans US tendu à 5 %", "direction": "up" },
+    { "label": "VIX au plus bas (14,8) — complaisance", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Jour férié : Paris, Francfort et Wall Street sont fermés pour Noël — rien à trader aujourd'hui. Hier (24/12), la prolongation de 6 mois de la trêve commerciale USA-Chine a lancé le rally de fin d'année : Wall Street au plus haut depuis mi-novembre et le VIX (l'indice de la peur) au plancher à 14,8. Le bémol : les taux restent très hauts (10 ans US à 5 %, Fed et BCE encore en train de monter leurs taux), ce qui plafonne la hausse — d'où une tech à la traîne. Prochaine vraie séance : lundi 28.",
+    "pourquoi": "Washington et Pékin ont repoussé de six mois leur trêve douanière : moins de risque de guerre commerciale, donc les investisseurs osent acheter des actions avant la fin d'année. En face, le pétrole reste cher (Brent ~91 $, +48 % sur 2026 à cause des tensions au Moyen-Orient), ce qui entretient l'inflation et oblige les banques centrales à garder des taux élevés.",
+    "evenement": "Aucune réunion ni chiffre aujourd'hui (Noël). Le décor récent : la Fed a monté ses taux le 9 décembre à 4,00–4,25 % et en prévoit encore deux en 2027 ; la BCE a relevé ses taux pour la 3e fois de l'année. L'inflation américaine reste élevée (PCE 3,8 % en novembre). Monter les taux = rendre le crédit plus cher pour freiner les prix.",
+    "plan_avant": "Journée fériée, aucune séance : on ne trade pas, on observe. Fourchette de référence sur le CAC : 8 300 (plancher) à 8 440 (plafond).",
+    "plan_apres": "À la réouverture lundi 28 : au-dessus de 8 440, le rally repart vers 8 500 ; sous 8 300, la prudence liée aux taux reprend le dessus.",
+    "a_surveiller": "Le 10 ans US à 5 % (le vrai frein du marché) et le pétrole. En Asie, ouverte aujourd'hui, le Nikkei rend 0,6 % et Shanghai 0,4 % — petite prise de bénéfices après le rebond.",
+    "overnight": "Séance du 24/12 — Dow +0,86 % (record, > 50 500) · S&P 500 +0,71 % (plus haut depuis mi-nov.) · Nasdaq +0,63 %.",
+    "inflation": "3,8 % (PCE de novembre publié le 23/12 ; sous-jacent 3,4 %)"
+  },
+  "sources": ["Reuters", "Trading Economics", "Investing.com", "Kitco", "Associated Press"]
+}
