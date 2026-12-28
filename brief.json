@@ -1,0 +1,61 @@
+{
+  "meta": { "date_str": "lundi 28 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence sur la tech — tour de vis US sur les puces, dollar au plus haut depuis 21 mois",
+    "pivot": "CAC 8 380",
+    "ne_pas_lacher": "8 320",
+    "vol": "VIX très bas à 14,8 — complaisance d'avant fin d'année"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8382,   "close_prev": 8356,   "sup1": 8320,   "sup2": 8260,   "res1": 8420,   "res2": 8480,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 26306,  "close_prev": 25940,  "sup1": 26050,  "sup2": 25800,  "res1": 26500,  "res2": 26700,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0698, "close_prev": 1.0695, "sup1": 1.0663, "sup2": 1.0610, "res1": 1.0750, "res2": 1.0820, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.7,   "close_prev": 90.8,   "sup1": 89.0,   "sup2": 87.5,   "res1": 92.5,   "res2": 94.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3606,   "close_prev": 3638,   "sup1": 3560,   "sup2": 3500,   "res1": 3660,   "res2": 3720,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.03,   "close_prev": 5.03,   "sup1": 4.95,   "sup2": 4.86,   "res1": 5.10,   "res2": 5.20,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.86 }, { "t": "5Y", "v": 4.90 }, { "t": "10Y", "v": 5.03 } ],
+    "bund10y": 3.24, "oat10y": 4.66, "spread_2s10s": 17, "spread_oat_bund": 142
+  },
+  "volatilite": { "vix": 14.82 },
+  "cross_asset": [
+    { "label": "Dow", "pct": 0.86 }, { "label": "S&P 500", "pct": 0.71 }, { "label": "Nasdaq", "pct": 0.63 },
+    { "label": "Nikkei", "pct": -0.39 }, { "label": "Hang Seng", "pct": -1.0 }, { "label": "Kospi", "pct": -1.6 }
+  ],
+  "agenda": [
+    { "heure": "14:30", "evenement": "Balance commerciale des biens (avance, nov.)", "attendu": "−145,8 Md$", "precedent": "−149,7 Md$", "tier": 2, "evenement_du_jour": true },
+    { "heure": "14:30", "evenement": "Stocks de gros (avance, nov.)", "attendu": "+0,5 %", "precedent": "+1,0 %", "tier": 3, "evenement_du_jour": false },
+    { "heure": "16:30", "evenement": "Indice manufacturier Fed de Dallas (déc.)", "attendu": "6,5", "precedent": "6,8", "tier": 3, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Tech / Semis", "biais": "baissier", "pct": null },
+    { "secteur": "Énergie", "biais": "haussier", "pct": null },
+    { "secteur": "Banques", "biais": "haussier", "pct": null },
+    { "secteur": "Luxe", "biais": "baissier", "pct": null },
+    { "secteur": "Automobile", "biais": "baissier", "pct": null },
+    { "secteur": "Santé / Défensives", "biais": "neutre", "pct": null }
+  ],
+  "playbook": [
+    { "si": "La vente sur les puces s'étend (risk-off tech)", "proba": 35, "alors": "CAC sous 8 320, repli vers 8 260 ; futures Nasdaq lourds, EUR/USD teste 1,0663", "biais": "short" },
+    { "si": "Le marché digère, liquidité fine de fin d'année", "proba": 50, "alors": "Range : CAC tient 8 320–8 420, le dollar reste fort près de 1,07", "biais": "attente" },
+    { "si": "Achats de fin d'année hors-tech (énergie, banques)", "proba": 15, "alors": "CAC repasse 8 420 vers 8 480, énergie et banques en tête", "biais": "long" }
+  ],
+  "invalidation": "Un retour du 10 ans US sous 4,95 % (détente des taux) redonnerait de l'air à la tech ; au-dessus de 5,10 %, la pression sur les valeurs de croissance s'aggrave.",
+  "delta": [
+    { "label": "Durcissement US sur les puces vers la Chine", "direction": "down" },
+    { "label": "Dollar au plus haut depuis 21 mois", "direction": "up" },
+    { "label": "10 ans US au-dessus de 5 %", "direction": "up" },
+    { "label": "Pétrole ferme (meilleure année depuis 2021)", "direction": "up" }
+  ],
+  "condense": {
+    "idee": "Ambiance prudente en ce lundi de fin d'année. Vendredi (Noël) les marchés étaient fermés ; jeudi, Wall Street et l'Europe avaient fini en hausse. Mais cette nuit l'Asie a baissé : les valeurs de puces électroniques (semi-conducteurs) chutent après un vote du Congrès américain limitant l'accès de la Chine aux puces les plus avancées. La tech est donc sous pression, même si le CAC avait clôturé en légère hausse jeudi.",
+    "pourquoi": "Deux freins en même temps : (1) le nouveau tour de vis américain sur les puces fait peur aux valeurs technos (Corée du Sud −1,6 %, Hong Kong −1,0 % cette nuit) ; (2) le dollar est au plus haut depuis près de 2 ans et le taux à 10 ans américain dépasse 5 %, ce qui rend les actions — surtout la tech — moins attractives face à des obligations qui paient beaucoup.",
+    "evenement": "Pas de publication majeure aujourd'hui. Aux États-Unis : balance commerciale des biens et stocks de gros (14h30), puis l'indice industriel de la Fed de Dallas (16h30). Rien qui, seul, fasse bouger fortement le marché — mais la liquidité est faible en fin d'année, ce qui peut exagérer les mouvements.",
+    "plan_avant": "matinée possiblement calme ; on regarde si la vente sur la tech asiatique contamine l'ouverture européenne (ASML, SAP, ASM International).",
+    "plan_apres": "si le CAC casse 8 320 à la baisse, repli vers 8 260 ; tant qu'il tient, range 8 320–8 420. Au-dessus de 8 420, retour possible vers 8 480.",
+    "a_surveiller": "les semi-conducteurs et le taux 10 ans US (5,03 %) : s'il monte encore, la tech souffre davantage ; l'énergie reste soutenue par un Brent près de 91 $.",
+    "overnight": "Jeudi (dernière séance, veille de Noël) : Dow +0,86 %, S&P +0,71 %, Nasdaq +0,63 %. Cette nuit en Asie : Kospi −1,6 %, Hang Seng −1,0 %, Nikkei −0,4 %."
+  },
+  "sources": ["TradingEconomics", "Reuters", "Newsquawk", "FXStreet", "CNBC"]
+}
