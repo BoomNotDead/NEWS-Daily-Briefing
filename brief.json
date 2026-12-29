@@ -1,0 +1,58 @@
+{
+  "meta": { "date_str": "mardi 29 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence sous tension — taux US au-dessus de 5 %, mais l'Asie et les cycliques résistent",
+    "pivot": "CAC 8 400",
+    "ne_pas_lacher": "8 350",
+    "vol": "VIX bas (15,4) mais en légère hausse"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8410,   "close_prev": 8401,   "sup1": 8350,   "sup2": 8300,   "res1": 8450,   "res2": 8500,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 26520,  "close_prev": 26455,  "sup1": 26300,  "sup2": 26100,  "res1": 26700,  "res2": 26900,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0670, "close_prev": 1.0696, "sup1": 1.0640, "sup2": 1.0600, "res1": 1.0720, "res2": 1.0780, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.1,   "close_prev": 89.2,   "sup1": 88.0,   "sup2": 86.5,   "res1": 91.5,   "res2": 93.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3603,   "close_prev": 3640,   "sup1": 3560,   "sup2": 3520,   "res1": 3660,   "res2": 3700,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.03,   "close_prev": 5.02,   "sup1": 4.95,   "sup2": 4.88,   "res1": 5.10,   "res2": 5.20,   "biais": "tendu",    "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.85 }, { "t": "5Y", "v": 4.88 }, { "t": "10Y", "v": 5.03 }, { "t": "30Y", "v": 5.44 } ],
+    "bund10y": 3.27, "oat10y": 4.73, "spread_2s10s": 18, "spread_oat_bund": 146
+  },
+  "volatilite": { "vix": 15.43 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -0.11 }, { "label": "S&P 500", "pct": -0.16 }, { "label": "Nasdaq", "pct": -0.38 },
+    { "label": "Nikkei", "pct": 0.70 }, { "label": "Hang Seng", "pct": 1.10 }, { "label": "Kospi", "pct": 1.20 }
+  ],
+  "agenda": [
+    { "heure": "15:00", "evenement": "Prix immobilier Case-Shiller 20 villes (octobre, a/a)", "attendu": "2,4 %", "precedent": "2,6 %", "tier": 2, "evenement_du_jour": false }
+  ],
+  "secteurs": [
+    { "secteur": "Énergie", "pct": null, "biais": "haussier" },
+    { "secteur": "Banques", "pct": null, "biais": "haussier" },
+    { "secteur": "Défense", "pct": null, "biais": "haussier" },
+    { "secteur": "Tech/Semis", "pct": null, "biais": "neutre" },
+    { "secteur": "Luxe", "pct": null, "biais": "baissier" },
+    { "secteur": "Immobilier/Utilities", "pct": null, "biais": "baissier" }
+  ],
+  "playbook": [
+    { "si": "Le 10 ans US repasse sous 4,95 % (adjudication 7 ans solide)", "proba": 30, "alors": "Soulagement : CAC vise 8 450 puis 8 500 ; invalidation sous 8 350", "biais": "long" },
+    { "si": "Taux stables autour de 5 %, volumes de fin d'année", "proba": 45, "alors": "Range calme : CAC coincé entre 8 350 et 8 450, volatilité faible", "biais": "attente" },
+    { "si": "Le 10 ans US franchit 5,10 % (adjudication 7 ans ratée, dollar qui accélère)", "proba": 25, "alors": "Tension : CAC teste 8 350 puis 8 300, EUR/USD sous 1,0640, l'or recule encore", "biais": "short" }
+  ],
+  "invalidation": "Un taux US à 10 ans qui franchit nettement 5,10 % (adjudication à 7 ans ratée) ferait replonger l'or et la tech, et briserait la résilience des actions européennes.",
+  "delta": [
+    { "label": "Taux US 10 ans au-dessus de 5 %", "direction": "up" },
+    { "label": "Dollar ferme (DXY 106,4)", "direction": "up" },
+    { "label": "Or retombé sous 3 600 $", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Le fil rouge du jour, ce sont les taux d'emprunt de l'État américain, qui dépassent 5 % — un niveau élevé. Quand les États-Unis doivent payer plus cher pour emprunter, l'argent devient plus rare et plus cher partout : ça soutient le dollar, ça pèse sur l'or et sur les valeurs technologiques. Pourtant, l'Asie a bien résisté cette nuit (Tokyo, Hong Kong en hausse) et Paris tient. Journée de tiraillement : la pression des taux d'un côté, la résistance des actions de l'autre.",
+    "pourquoi": "Les investisseurs parient désormais que la banque centrale américaine (la Fed) va encore monter ses taux en 2027, au lieu de les baisser. Du coup ils vendent les obligations, dont le rendement grimpe au-dessus de 5 %. Hier, une vente de dette américaine à 2 ans s'est faite au taux le plus élevé depuis 2024 : signe que les acheteurs se font plus rares.",
+    "evenement": "Pas de grande statistique aujourd'hui. Le vrai test, c'est une vente de dette américaine à 7 ans (44 milliards de dollars) en soirée : si les acheteurs boudent, les taux peuvent monter encore. Côté chiffres, seuls les prix de l'immobilier américain (indice Case-Shiller) sortent à 15 h (attendu +2,4 % sur un an, après +2,6 %).",
+    "plan_avant": "avant la vente de dette américaine du soir, peu de catalyseur : marché calme et volumes faibles (semaine entre Noël et Nouvel An).",
+    "plan_apres": "on surveille le taux à 10 ans : repasse-t-il sous 4,95 % (bon signe pour les actions) ou franchit-il 5,10 % (mauvais signe) ? Sur le CAC, zone 8 350 à surveiller à la baisse, 8 450 à la hausse.",
+    "a_surveiller": "le taux US à 10 ans (5,03 %), le dollar (DXY 106,4), le pétrole (Brent ~90 $, tendu par des attaques près du détroit d'Ormuz) et l'or, retombé sous 3 600 $.",
+    "overnight": "Wall Street en léger recul lundi (S&P −0,16 %, Nasdaq −0,38 %) ; l'Asie en hausse ce matin (Nikkei +0,7 %, Hong Kong +1,1 %, Séoul +1,2 %)."
+  },
+  "sources": ["Reuters", "Investing.com", "TradingEconomics", "CNBC", "AP"]
+}
