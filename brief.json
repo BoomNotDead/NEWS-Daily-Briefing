@@ -1,0 +1,57 @@
+{
+  "meta": { "date_str": "mercredi 30 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Prudence — les taux US au-dessus de 5 % pèsent sur la tech, l'Europe résiste mieux",
+    "pivot": "CAC 8 400",
+    "ne_pas_lacher": "8 320",
+    "vol": "Minutes de la Fed à 20h : pic de volatilité possible (VIX revenu vers 15-17)"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8396,   "close_prev": 8401,   "sup1": 8350,   "sup2": 8320,   "res1": 8450,   "res2": 8500,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 26494,  "close_prev": 26454,  "sup1": 26300,  "sup2": 26100,  "res1": 26650,  "res2": 26850,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0626, "close_prev": 1.0669, "sup1": 1.0580, "sup2": 1.0540, "res1": 1.0680, "res2": 1.0730, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 89.4,   "close_prev": 90.15,  "sup1": 88.0,   "sup2": 86.5,   "res1": 91.0,   "res2": 92.5,   "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3553,   "close_prev": 3603,   "sup1": 3500,   "sup2": 3450,   "res1": 3620,   "res2": 3680,   "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.06,   "close_prev": 4.99,   "sup1": 4.95,   "sup2": 4.88,   "res1": 5.10,   "res2": 5.18,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.86 }, { "t": "5Y", "v": 4.89 }, { "t": "10Y", "v": 5.06 } ],
+    "bund10y": 3.28, "oat10y": 4.71, "spread_2s10s": 20, "spread_oat_bund": 143
+  },
+  "cross_asset": [
+    { "label": "S&P 500", "pct": -0.35 }, { "label": "Nasdaq", "pct": -0.61 }, { "label": "Dow", "pct": -0.05 },
+    { "label": "DAX", "pct": 0.15 }, { "label": "CAC 40", "pct": -0.06 },
+    { "label": "Or", "pct": -1.38 }, { "label": "Brent", "pct": -0.87 }, { "label": "EUR/USD", "pct": -0.40 }
+  ],
+  "agenda": [
+    { "heure": "15:45", "evenement": "Chicago PMI (baromètre d'activité de la région de Chicago)", "attendu": "57,0", "precedent": "57,4", "tier": 2, "evenement_du_jour": false },
+    { "heure": "20:00", "evenement": "Compte-rendu de la Fed (minutes du FOMC)", "tier": 1, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Tech / Semis", "pct": null, "biais": "baissier" },
+    { "secteur": "Médias / Com.", "pct": null, "biais": "baissier" },
+    { "secteur": "Services collectivités", "pct": null, "biais": "haussier" },
+    { "secteur": "Industrie", "pct": null, "biais": "haussier" }
+  ],
+  "playbook": [
+    { "si": "Minutes « fermes » (Fed inquiète de l'inflation, baisses repoussées)", "proba": 40, "alors": "Taux grimpent : CAC teste 8 320, EUR/USD < 1,0580, la tech reste sous pression", "biais": "short" },
+    { "si": "Minutes équilibrées (ton neutre, décisions au cas par cas)", "proba": 45, "alors": "Range : CAC entre 8 350 et 8 450, dollar stable, la volatilité retombe après 20h", "biais": "attente" },
+    { "si": "Minutes « accommodantes » (ouverture à des baisses malgré l'inflation)", "proba": 15, "alors": "Détente des taux : rebond tech, CAC vise 8 480, EUR/USD rebondit > 1,0680", "biais": "long" }
+  ],
+  "invalidation": "Si le taux US 10 ans repasse durablement sous 4,90 %, la pression sur la tech se relâche et le scénario prudent perd de sa force.",
+  "delta": [
+    { "label": "Taux US 10 ans repassé au-dessus de 5 %", "direction": "up" },
+    { "label": "Tech américaine en repli (Micron −4,5 %)", "direction": "down" },
+    { "label": "Or sous pression (−1,4 %), dollar au plus haut de l'année", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Ambiance prudente ce matin : le taux d'emprunt de l'État américain à 10 ans est repassé au-dessus de 5 %, un niveau qu'on n'avait plus vu depuis longtemps. Cela fait mal aux grandes valeurs technologiques, très sensibles aux taux : Wall Street a fini en baisse (Nasdaq −0,6 %). Mais l'Europe résiste bien mieux (CAC quasi stable, DAX en légère hausse) car ses indices contiennent moins de techno. Tout le monde attend le compte-rendu de la banque centrale US à 20h.",
+    "pourquoi": "Quand les taux montent, prêter son argent sans risque (obligations d'État) rapporte davantage : les actions chères, surtout la techno, deviennent moins attractives, et l'or — qui ne verse aucun intérêt — baisse aussi (−1,4 %). Le dollar, lui, se renforce : l'euro tombe à 1,06, son plus bas de l'année.",
+    "evenement": "À 20h (heure de Paris), publication du compte-rendu (les « minutes ») de la dernière réunion de la banque centrale américaine, la Fed. On n'y attend aucun chiffre : ce qui compte, c'est le TON. La Fed s'inquiète-t-elle encore de l'inflation ? Laisse-t-elle entendre qu'elle ne baissera plus ses taux, voire qu'elle pourrait les remonter ? C'est cela qui fera bouger les marchés ce soir.",
+    "plan_avant": "séance plutôt calme et peu directionnelle avant 20h, avec des volumes faibles (période de fêtes).",
+    "plan_apres": "réaction possiblement vive à 20h. On regarde si le CAC tient 8 400 : sous 8 320 le signal devient plus négatif, au-dessus de 8 450 l'inquiétude se calme.",
+    "a_surveiller": "le taux US 10 ans (reste-t-il au-dessus de 5 % ?), la techno américaine (Micron a chuté de 4,5 %) et le dollar (euro sous 1,06 ?).",
+    "overnight": "Dow −0,05 % · S&P 500 −0,35 % · Nasdaq −0,61 % (la techno a pesé)."
+  },
+  "sources": ["CNBC", "The Motley Fool", "Trading Economics", "Econoday", "Reuters"]
+}
