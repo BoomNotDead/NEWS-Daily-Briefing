@@ -1,0 +1,60 @@
+{
+  "meta": { "date_str": "jeudi 31 décembre 2026", "heure": "08:00", "snapshot": "07:55", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Risk-off importé — le CAC doit rattraper la baisse de Wall Street",
+    "pivot": "CAC 8 405",
+    "ne_pas_lacher": "8 350",
+    "vol": "VIX remonté à 16,8 (+8 %), liquidité de fin d'année très faible"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8405.01, "close_prev": 8396.09, "sup1": 8350,  "sup2": 8300,  "res1": 8440,  "res2": 8500,  "biais": "baissier", "decimals": 0 },
+    { "actif": "DAX",       "spot": 26585,   "close_prev": 26493.64, "sup1": 26400, "sup2": 26200, "res1": 26700, "res2": 26850, "biais": "neutre",  "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0600,  "close_prev": null,    "sup1": 1.0550, "sup2": 1.0500, "res1": 1.0660, "res2": 1.0720, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 87.03,   "close_prev": 89.37,   "sup1": 85.0,  "sup2": 83.0,  "res1": 89.0,  "res2": 91.0,  "biais": "baissier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3522,    "close_prev": 3542.20, "sup1": 3480,  "sup2": 3420,  "res1": 3560,  "res2": 3600,  "biais": "baissier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.06,    "close_prev": 5.07,    "sup1": 5.00,  "sup2": 4.95,  "res1": 5.10,  "res2": 5.15,  "biais": "tension", "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.83 }, { "t": "10Y", "v": 5.06 } ],
+    "bund10y": 3.29, "oat10y": null, "spread_2s10s": 23, "spread_oat_bund": null,
+    "fed_funds_proba": "≈ 60 % de hausse en janvier", "fed_funds_range": "4,00–4,25 %"
+  },
+  "volatilite": { "vix": 16.82 },
+  "cross_asset": [
+    { "label": "S&P 500", "pct": -0.84 }, { "label": "Nasdaq", "pct": -0.83 }, { "label": "Dow", "pct": -0.98 },
+    { "label": "Nikkei", "pct": 0.48 }, { "label": "Hang Seng", "pct": 1.0 }, { "label": "Brent", "pct": -2.62 }
+  ],
+  "agenda": [
+    { "heure": "14:30", "evenement": "Inscriptions hebdomadaires au chômage (États-Unis)", "attendu": "185k", "precedent": "181k", "tier": 2, "evenement_du_jour": true }
+  ],
+  "secteurs": [
+    { "secteur": "Semi-conducteurs (US, veille)", "pct": -1.49, "biais": "baissier" },
+    { "secteur": "Banques", "pct": null, "biais": "haussier" },
+    { "secteur": "Énergie", "pct": null, "biais": "baissier" },
+    { "secteur": "Or / Mines", "pct": -0.57, "biais": "baissier" },
+    { "secteur": "Cyber / Logiciel", "pct": null, "biais": "haussier" },
+    { "secteur": "Luxe", "pct": null, "biais": "neutre" }
+  ],
+  "playbook": [
+    { "si": "Ouverture en gap baissier : le CAC rattrape Wall Street", "proba": 55, "alors": "Baisse : test de 8 350, puis 8 300 si le 10 ans US reste > 5 %", "biais": "short" },
+    { "si": "Séance écourtée atone, baisse US déjà digérée", "proba": 30, "alors": "Range 8 380–8 440, la volatilité retombe vite", "biais": "attente" },
+    { "si": "Détente du 10 ans US sous 5 % + claims faibles", "proba": 15, "alors": "Rebond vers 8 440, puis 8 500", "biais": "long" }
+  ],
+  "invalidation": "Un retour du 10 ans US sous 5,00 % et un DXY qui recule sous 106 invalident le scénario risk-off : les actions européennes pourraient refermer le gap d'ouverture.",
+  "delta": [
+    { "label": "Taux US 10 ans ancrés au-dessus de 5 %", "direction": "up" },
+    { "label": "Dollar au plus haut depuis 22 mois (DXY ~107)", "direction": "up" },
+    { "label": "Pétrole en forte baisse (stocks US)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Attention au décalage horaire. Wall Street a baissé pour la 3e séance d'affilée hier soir après un compte-rendu de la Fed plus « ferme » que prévu. Mais les Bourses européennes avaient déjà fermé HIER en léger vert (CAC +0,11 %) AVANT cette publication (parue à 20h, Paris). Le petit vert d'hier n'est donc pas un signal haussier : ce matin, le CAC ouvre (9h) avec un gap baissier pour « rattraper » New York — dans une demi-séance de fin d'année, très peu animée et avec Francfort (DAX) fermé.",
+    "pourquoi": "La Fed (banque centrale américaine) a laissé entendre qu'elle pourrait ENCORE monter ses taux en 2027, car l'inflation ne baisse plus (bloquée à 3,7 %). Des taux plus hauts = emprunter coûte plus cher = défavorable aux actions et à l'or (qui ne rapporte pas d'intérêt). Le dollar, lui, en profite : il est au plus haut depuis près de 2 ans.",
+    "evenement": "Compte-rendu (les « minutes ») de la réunion de décembre de la Fed. Le marché estime désormais à environ 60 % le risque d'une hausse de taux en janvier, et autant en mars (contre ~40 % il y a un mois). Côté chiffres du jour : seules les inscriptions hebdomadaires au chômage aux États-Unis (14h30, attendu 185k, précédent 181k).",
+    "plan_avant": "séance de demi-journée (clôture Paris vers 14h05), Francfort fermé, liquidité minimale : les mouvements peuvent être exagérés. On regarde d'abord comment le CAC ouvre à 9h.",
+    "plan_apres": "après 14h30 (chômage US) et l'ouverture de Wall Street, on surveille si le CAC tient 8 350 (sinon direction 8 300) ou s'il rebondit vers 8 440.",
+    "a_surveiller": "le taux US 10 ans (au-dessus de 5 % = pression sur les actions), le dollar (DXY ~107) et les fabricants de puces européens (ASML, STMicro) après la chute des semi-conducteurs US (−1,5 %) hier.",
+    "overnight": "Dow 49 962 (−0,98 %, repassé sous 50 000) · S&P 500 −0,84 % · Nasdaq −0,83 % · Hang Seng +1,0 %.",
+    "inflation": "3,7 % (novembre) — cœur 2,9 %, toujours loin de la cible de 2 %"
+  },
+  "sources": ["Kitco", "Trading Economics", "Reuters", "Associated Press", "Euronext", "BLS"]
+}
