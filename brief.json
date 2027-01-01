@@ -1,0 +1,51 @@
+{
+  "meta": { "date_str": "vendredi 1er janvier 2027", "heure": "08:00", "snapshot": "clôtures du 31/12/2026", "tz": "Europe/Paris" },
+  "verdict": {
+    "biais": "Marchés fermés (Jour de l'An) — on hérite d'un régime prudent : choc pétrolier + taux hauts",
+    "pivot": "CAC 8 378 (dernier cours 2026)",
+    "ne_pas_lacher": "8 320",
+    "vol": "VIX 17,7 — encore contenu mais remonte"
+  },
+  "niveaux": [
+    { "actif": "CAC 40",    "spot": 8377.92, "close_prev": 8405,    "sup1": 8320,   "sup2": 8250,   "res1": 8440,   "res2": 8500,   "biais": "neutre",   "decimals": 0 },
+    { "actif": "DAX",       "spot": 26585.06,"close_prev": 26492,   "sup1": 26400,  "sup2": 26150,  "res1": 26800,  "res2": 27000,  "biais": "neutre",   "decimals": 0 },
+    { "actif": "S&P 500",   "spot": 7265.61, "close_prev": 7331,    "sup1": 7200,   "sup2": 7100,   "res1": 7350,   "res2": 7450,   "biais": "baissier", "decimals": 0 },
+    { "actif": "EUR/USD",   "spot": 1.0545,  "close_prev": 1.0599,  "sup1": 1.0480, "sup2": 1.0400, "res1": 1.0600, "res2": 1.0680, "biais": "baissier", "decimals": 4 },
+    { "actif": "Brent",     "spot": 90.09,   "close_prev": 84.2,    "sup1": 87.0,   "sup2": 84.0,   "res1": 93.0,   "res2": 96.0,   "biais": "haussier", "decimals": 1, "unit": "$" },
+    { "actif": "Or",        "spot": 3577,    "close_prev": 3522,    "sup1": 3520,   "sup2": 3450,   "res1": 3650,   "res2": 3720,   "biais": "haussier", "decimals": 0, "unit": "$" },
+    { "actif": "US 10 ans", "spot": 5.13,    "close_prev": 5.08,    "sup1": 5.05,   "sup2": 4.95,   "res1": 5.20,   "res2": 5.30,   "biais": "tension",  "decimals": 2, "unit": "%" }
+  ],
+  "courbe": {
+    "points": [ { "t": "2Y", "v": 4.90 }, { "t": "10Y", "v": 5.13 } ],
+    "bund10y": 3.30, "oat10y": 4.75, "spread_2s10s": 23, "spread_oat_bund": 145
+  },
+  "volatilite": { "vix": 17.69 },
+  "cross_asset": [
+    { "label": "Dow", "pct": -0.88 }, { "label": "S&P 500", "pct": -0.90 }, { "label": "Nasdaq", "pct": -0.96 },
+    { "label": "Euro Stoxx 50", "pct": -0.17 }, { "label": "Brent", "pct": 7.0 }, { "label": "Or", "pct": 1.56 }
+  ],
+  "agenda": [
+    { "heure": "—", "evenement": "Jour de l'An — Bourses fermées (Paris, Francfort, Wall Street, Asie), aucune publication macro", "tier": 3, "evenement_du_jour": true }
+  ],
+  "playbook": [
+    { "si": "Le pétrole reste tendu à la réouverture (Brent > 93 $)", "proba": 35, "alors": "Pression baissière : CAC teste 8 320 puis 8 250, US 10 ans vers 5,20 %", "biais": "short" },
+    { "si": "Détente du pétrole (Brent repasse sous 87 $)", "proba": 30, "alors": "Soulagement : CAC rebondit vers 8 440/8 500, taux se calment", "biais": "long" },
+    { "si": "Reprise calme, faibles volumes de début d'année", "proba": 35, "alors": "Range d'attente 8 320–8 440, le marché digère le choc de fin 2026", "biais": "attente" }
+  ],
+  "invalidation": "Un repli durable du Brent sous 84 $ (comblement du choc du 31 déc.) désamorcerait le scénario prudent et rouvrirait la porte à un rebond des actions et à une détente des taux.",
+  "delta": [
+    { "label": "Pétrole en forte hausse (choc Iran, Brent +7 %)", "direction": "up" },
+    { "label": "Taux US 10 ans au plus haut (~5,13 %)", "direction": "up" },
+    { "label": "Euro au plus bas depuis ~21 mois (proche 1,05)", "direction": "down" }
+  ],
+  "condense": {
+    "idee": "Aujourd'hui c'est le 1er janvier, Jour de l'An : toutes les Bourses sont fermées (Paris, Francfort, Wall Street, Asie). Il n'y a donc PAS de séance aujourd'hui, ni cette nuit — prochaine ouverture lundi 4 janvier. Ce brief fait le point sur la façon dont 2026 s'est terminé et sur ce qui attend à la réouverture : une fin d'année dans le rouge, avec 4 séances de baisse d'affilée à Wall Street.",
+    "pourquoi": "Le moteur de la baisse, c'est le pétrole : le Brent a bondi d'environ +7 % le 31 décembre (vers 90 $) à cause du conflit USA-Iran. Un pétrole cher renchérit tout → peur d'un retour de l'inflation → les taux d'emprunt montent (le 10 ans américain est très haut, ~5,13 %) → cela pèse sur les actions et pousse le dollar à la hausse (valeur refuge). L'euro en fait les frais : ~1,05, son plus bas depuis près de 21 mois.",
+    "evenement": "Rien aujourd'hui : jour férié, aucune publication économique, marchés fermés partout. Le fil conducteur à suivre pour la réouverture reste le prix du pétrole et le niveau des taux américains.",
+    "plan_avant": "pas de trading aujourd'hui ni ce week-end ; on prépare ses niveaux pour lundi.",
+    "plan_apres": "à la réouverture de lundi, on regarde si le Brent reste au-dessus de 90 $ (pression sur les actions, CAC vers 8 320) ou s'il reflue sous 87 $ (rebond possible vers 8 440).",
+    "a_surveiller": "le Brent (seuil 90 $), le taux US 10 ans (seuil 5,20 %) et l'euro (plus bas ~21 mois, proche 1,05).",
+    "overnight": "Aucune séance (jour férié). Rappel des derniers cours de 2026 (clôture du 31 déc.) : S&P 500 −0,90 %, Nasdaq −0,96 %, Dow −0,88 %, CAC 40 −0,32 %. Asie aussi fermée (le Japon rouvre le 5 janvier)."
+  },
+  "sources": ["CNBC", "Yahoo Finance", "Reuters", "TradingEconomics", "Kitco"]
+}
